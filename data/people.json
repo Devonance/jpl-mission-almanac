@@ -1,0 +1,4536 @@
+{
+"A01": [
+{
+"name": "Frank Malina",
+"role": "Founding member (Caltech graduate student)",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+},
+{
+"name": "Qian Xuesen",
+"role": "Founding member (Caltech graduate student)",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+},
+{
+"name": "Weld Arnold",
+"role": "Founding member (Caltech graduate student)",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+},
+{
+"name": "Apollo M. O. Smith",
+"role": "Founding member (Caltech graduate student)",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+},
+{
+"name": "Jack Parsons",
+"role": "Founding member",
+"source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+},
+{
+"name": "Edward S. Forman",
+"role": "Founding member",
+"source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+},
+{
+"name": "Martin Summerfield",
+"role": "Participant, 1941 JATO demonstration",
+"source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+}
+],
+"B01": [
+{
+"name": "William Hayward Pickering",
+"role": "Director, spacecraft design and build",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Explorer_1"
+},
+{
+"name": "James A. Van Allen",
+"role": "Director, scientific instrumentation",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Explorer_1"
+},
+{
+"name": "George H. Ludwig",
+"role": "Designer, Geiger-Muller tube instrument",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Explorer_1"
+}
+],
+"B13": [
+{
+"name": "Carl Sagan",
+"role": "Mariner R scientist",
+"source": "https://en.wikipedia.org/wiki/Mariner_2"
+},
+{
+"name": "Jack N. James",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/"
+},
+{
+"name": "William Hayward Pickering",
+"role": "Director of JPL",
+"org": "JPL",
+"source": "https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/"
+}
+],
+"B25": [
+{
+"name": "Edward C. Stone",
+"role": "Project scientist",
+"source": "https://en.wikipedia.org/wiki/Voyager_2"
+},
+{
+"name": "Suzanne Dodd",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Voyager_2"
+},
+{
+"name": "Gary Flandro",
+"role": "Conceived the Grand Tour concept",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "RL Heacock",
+"role": "Project engineer",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Carl Sagan",
+"role": "Chair, Golden Record contents committee",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Bradford A. Smith",
+"role": "PI, Imaging Science System",
+"org": "University of Arizona",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Von R. Eshleman",
+"role": "PI, Radio Science System",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Rudolf Hanel",
+"role": "PI, IRIS infrared interferometer spectrometer",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "A. Lyle Broadfoot",
+"role": "PI, Ultraviolet Spectrometer",
+"org": "University of Southern California",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Norman F. Ness",
+"role": "PI, Magnetometer",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Herbert S. Bridge",
+"role": "PI, Plasma Spectrometer",
+"org": "MIT",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Stamatios Krimigis",
+"role": "PI, Low Energy Charged Particle instrument",
+"org": "JHU/APL / University of Maryland",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Rochus Eugen Vogt",
+"role": "PI, Cosmic Ray System",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Edward C. Stone",
+"role": "PI, Cosmic Ray System",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Alan C. Cummings",
+"role": "PI, Cosmic Ray System",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "James W. Warwick",
+"role": "PI, Planetary Radio Astronomy",
+"org": "University of Colorado",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Charles F. Lillie",
+"role": "PI, Photopolarimeter System",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Charles W. Hord",
+"role": "PI, Photopolarimeter System",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Frederick L. Scarf",
+"role": "PI, Plasma Wave Subsystem",
+"org": "TRW",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Donald Gurnett",
+"role": "PI, Plasma Wave Subsystem",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+}
+],
+"B29": [
+{
+"name": "Nigel Angold",
+"role": "Mission operations manager",
+"source": "https://en.wikipedia.org/wiki/Ulysses_(spacecraft)"
+},
+{
+"name": "Richard Marsden",
+"role": "Mission manager and project scientist (ESA)",
+"org": "ESA",
+"source": "https://sci.esa.int/web/ulysses/-/31020-mission-team"
+},
+{
+"name": "Ed B. Massey",
+"role": "Project manager (NASA/JPL)",
+"org": "NASA/JPL",
+"source": "https://sci.esa.int/web/ulysses/-/31020-mission-team"
+},
+{
+"name": "Edward J. Smith",
+"role": "Project scientist (NASA/JPL)",
+"org": "NASA/JPL",
+"source": "https://sci.esa.int/web/ulysses/-/31020-mission-team"
+},
+{
+"name": "Fernando Castro",
+"role": "Spacecraft operations manager",
+"org": "ESOC",
+"source": "https://sci.esa.int/web/ulysses/-/31020-mission-team"
+},
+{
+"name": "Cecil Tranquille",
+"role": "Ulysses Data System coordinator",
+"org": "ESA",
+"source": "https://sci.esa.int/web/ulysses/-/31020-mission-team"
+}
+],
+"B33": [
+{
+"name": "Carolyn Porco",
+"role": "Cassini scientist",
+"source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens"
+},
+{
+"name": "Earl Maize",
+"role": "Program manager (NASA)",
+"org": "NASA",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Linda J. Spilker",
+"role": "Project scientist (NASA)",
+"org": "NASA",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Amanda R. Hendrix",
+"role": "Deputy project scientist (NASA)",
+"org": "NASA",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Nora K. Alonge",
+"role": "Project science system engineer (NASA)",
+"org": "NASA",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Gerhard Schwehm",
+"role": "Mission manager (ESA)",
+"org": "ESA",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Nicolas Altobelli",
+"role": "Project scientist (ESA)",
+"org": "ESA",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Dave Young",
+"role": "PI, Cassini Plasma Spectrometer (CAPS)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Ralf Srama",
+"role": "PI, Cosmic Dust Analyzer (CDA)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Mike Flasar",
+"role": "PI, Composite Infrared Spectrometer (CIRS)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Hunter Waite",
+"role": "PI, Ion and Neutral Mass Spectrometer (INMS)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Michele Dougherty",
+"role": "PI, Magnetometer (MAG)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Stamatios Krimigis",
+"role": "PI, Magnetospheric Imaging Instrument (MIMI)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Don Gurnett",
+"role": "PI, Radio and Plasma Wave Science (RPWS)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Larry Esposito",
+"role": "PI, Ultraviolet Imaging Spectrograph (UVIS)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Virgil G. Kunde",
+"role": "Original PI, Composite Infrared Spectrometer (CIRS)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Carolyn Porco",
+"role": "Team leader, Imaging Science Subsystem (ISS)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Charles Elachi",
+"role": "Team leader, Cassini Radar (RADAR)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Richard G. French",
+"role": "Team leader, Radio Science (RSS)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Bob Brown",
+"role": "Team leader, Visible and Infrared Mapping Spectrometer (VIMS)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Steve Wall",
+"role": "Acting team leader, Cassini Radar (RADAR)",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Jeffrey N. Cuzzi",
+"role": "Interdisciplinary scientist",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Tamas I. Gombosi",
+"role": "Interdisciplinary scientist",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Jonathan Lunine",
+"role": "Interdisciplinary scientist",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Tobias C. Owen",
+"role": "Interdisciplinary scientist",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Laurence A. Soderblom",
+"role": "Interdisciplinary scientist",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Darrell Strobel",
+"role": "Interdisciplinary scientist",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Michel Blanc",
+"role": "Interdisciplinary scientist",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Daniel Gautier",
+"role": "Interdisciplinary scientist",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+},
+{
+"name": "Francois Raulin",
+"role": "Interdisciplinary scientist",
+"source": "https://sci.esa.int/web/cassini-huygens/-/49968-mission-team"
+}
+],
+"B37": [
+{
+"name": "Donald Brownlee",
+"role": "Principal investigator",
+"org": "University of Washington",
+"source": "https://en.wikipedia.org/wiki/Stardust_%28spacecraft%29"
+},
+{
+"name": "Ray Newburn",
+"role": "Lead investigator, Navigation Camera",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Stardust_%28spacecraft%29"
+},
+{
+"name": "Jochen Kissel",
+"role": "Lead investigator, CIDA",
+"org": "Max-Planck-Institut fur Aeronomie",
+"source": "https://en.wikipedia.org/wiki/Stardust_%28spacecraft%29"
+},
+{
+"name": "Anthony Tuzzolino",
+"role": "Lead investigator, DFMI",
+"org": "University of Chicago",
+"source": "https://en.wikipedia.org/wiki/Stardust_%28spacecraft%29"
+},
+{
+"name": "John D. Anderson",
+"role": "Lead investigator, Dynamic Science Experiment",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Stardust_%28spacecraft%29"
+}
+],
+"B41": [
+{
+"name": "Vandi Verma",
+"role": "Rover operator (driver)",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Opportunity_(rover)"
+},
+{
+"name": "Bruce Banerdt",
+"role": "Project scientist",
+"source": "https://en.wikipedia.org/wiki/Mars_Exploration_Rover"
+},
+{
+"name": "Ken Herkenhoff",
+"role": "Lead, Microscopic Imager development",
+"org": "U.S. Geological Survey Astrogeology Research Program",
+"source": "https://en.wikipedia.org/wiki/Mars_Exploration_Rover"
+},
+{
+"name": "Göstar Klingelhöfer",
+"role": "Developer, MIMOS II Mössbauer spectrometer",
+"org": "Johannes Gutenberg University Mainz",
+"source": "https://en.wikipedia.org/wiki/Mars_Exploration_Rover"
+},
+{
+"name": "Steven Squyres",
+"role": "Principal investigator",
+"source": "https://science.nasa.gov/mission/mer-opportunity"
+}
+],
+"B45": [
+{
+"name": "Barry Goldstein",
+"role": "Project manager",
+"source": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)"
+},
+{
+"name": "Diane Michelangeli",
+"role": "Lead, Meteorological Station (until 2007)",
+"org": "York University",
+"source": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)"
+},
+{
+"name": "James Whiteway",
+"role": "Lead, Meteorological Station (from 2007)",
+"org": "York University",
+"source": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)"
+},
+{
+"name": "Nilton Renno",
+"role": "Co-investigator",
+"org": "University of Michigan",
+"source": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)"
+},
+{
+"name": "Sam Kounaves",
+"role": "Co-investigator",
+"org": "Tufts University",
+"source": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)"
+},
+{
+"name": "Chris McKay",
+"role": "Co-investigator",
+"org": "NASA",
+"source": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)"
+}
+],
+"B49": [
+{
+"name": "W. Bruce Banerdt",
+"role": "Principal investigator",
+"source": "https://en.wikipedia.org/wiki/InSight"
+},
+{
+"name": "Suzanne Smrekar",
+"role": "Lead, HP3 instrument",
+"source": "https://en.wikipedia.org/wiki/InSight"
+},
+{
+"name": "William Folkner",
+"role": "PI, RISE",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/InSight"
+},
+{
+"name": "Philippe Lognonné",
+"role": "PI, SEIS",
+"org": "IPGP",
+"source": "https://en.wikipedia.org/wiki/InSight"
+},
+{
+"name": "Tilman Spohn",
+"role": "PI, HP3",
+"org": "DLR Institute of Planetary Research",
+"source": "https://en.wikipedia.org/wiki/InSight"
+},
+{
+"name": "Tom Hoffman",
+"role": "Project manager",
+"source": "https://en.wikipedia.org/wiki/InSight"
+},
+{
+"name": "Henry Stone",
+"role": "Deputy project manager",
+"source": "https://en.wikipedia.org/wiki/InSight"
+}
+],
+"B53": [
+{
+"name": "Lindy Elkins-Tanton",
+"role": "Principal investigator",
+"org": "Arizona State University",
+"source": "https://en.wikipedia.org/wiki/Psyche_%28spacecraft%29"
+},
+{
+"name": "Ben Weiss",
+"role": "Deputy principal investigator",
+"org": "MIT",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Robert Mase",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Carol Polanskey",
+"role": "Project scientist",
+"org": "JPL",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Alex Lumnah",
+"role": "Project chief engineer",
+"org": "JPL",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Tim Weise",
+"role": "Mission manager",
+"org": "JPL",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Chuck Scott",
+"role": "Deputy mission manager",
+"org": "JPL",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Peter Lord",
+"role": "SEP Chassis program manager",
+"org": "Intuitive Machines",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Sarah Noble",
+"role": "Program scientist",
+"org": "NASA HQ",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Bo Trieu",
+"role": "Program executive",
+"org": "NASA HQ",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Jim Bell",
+"role": "Co-investigator",
+"org": "Arizona State University",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "David Lawrence",
+"role": "Co-investigator",
+"org": "Johns Hopkins University Applied Physics Laboratory",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Maria Zuber",
+"role": "Co-investigator",
+"org": "MIT",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Carol Raymond",
+"role": "Co-investigator",
+"org": "JPL",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Chris Russell",
+"role": "Co-investigator",
+"org": "UCLA",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Ryan Park",
+"role": "Co-investigator",
+"org": "JPL",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Thomas Prettyman",
+"role": "Co-investigator",
+"org": "Planetary Science Institute",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "William Bottke",
+"role": "Co-investigator",
+"org": "Southwest Research Institute",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Richard Binzel",
+"role": "Co-investigator",
+"org": "MIT",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+},
+{
+"name": "Erik Asphaug",
+"role": "Co-investigator",
+"org": "University of Arizona",
+"source": "https://psyche.ssl.berkeley.edu/?p=11"
+}
+],
+"C10": [
+{
+"name": "Gillian Wright",
+"role": "Lead, MIRI European Consortium",
+"org": "UK Astronomy Technology Centre",
+"source": "https://en.wikipedia.org/wiki/Mid-Infrared_Instrument"
+},
+{
+"name": "George Rieke",
+"role": "Lead, MIRI US team",
+"org": "University of Arizona",
+"source": "https://en.wikipedia.org/wiki/Mid-Infrared_Instrument"
+},
+{
+"name": "Analyn Schneider",
+"role": "Project manager (MIRI, JPL)",
+"org": "JPL",
+"source": "https://www.nasa.gov/solar-system/webb-telescopes-coldest-instrument-reaches-operating-temperature/"
+},
+{
+"name": "Mike Ressler",
+"role": "Project scientist (MIRI, JPL)",
+"org": "JPL",
+"source": "https://www.nasa.gov/solar-system/webb-telescopes-coldest-instrument-reaches-operating-temperature/"
+},
+{
+"name": "Alistair Glasse",
+"role": "Instrument scientist (MIRI)",
+"org": "UK Astronomy Technology Centre",
+"source": "https://www.nasa.gov/solar-system/webb-telescopes-coldest-instrument-reaches-operating-temperature/"
+},
+{
+"name": "Laszlo Tamas",
+"role": "Manager, MIRI European Consortium",
+"org": "UK Astronomy Technology Centre",
+"source": "https://www.nasa.gov/solar-system/webb-telescopes-coldest-instrument-reaches-operating-temperature/"
+}
+],
+"C06": [
+{
+"name": "Thomas Passvogel",
+"role": "Program manager (Herschel)",
+"source": "https://en.wikipedia.org/wiki/Herschel_Space_Observatory"
+},
+{
+"name": "Johannes Riedinger",
+"role": "Mission manager (Herschel)",
+"source": "https://en.wikipedia.org/wiki/Herschel_Space_Observatory"
+},
+{
+"name": "Nazzareno Mandolesi",
+"role": "Principal investigator (Planck)",
+"source": "https://en.wikipedia.org/wiki/Planck_(spacecraft)"
+},
+{
+"name": "Jean-Loup Puget",
+"role": "Principal investigator (Planck)",
+"source": "https://en.wikipedia.org/wiki/Planck_(spacecraft)"
+},
+{
+"name": "Ulf Israelsson",
+"role": "Project manager (NASA, Herschel and Planck)",
+"org": "JPL",
+"source": "https://herschel.caltech.edu/news/nhsc2009-012"
+},
+{
+"name": "Paul Goldsmith",
+"role": "Project scientist (NASA Herschel)",
+"org": "JPL",
+"source": "https://herschel.caltech.edu/news/nhsc2009-012"
+},
+{
+"name": "Charles Lawrence",
+"role": "Project scientist (NASA Planck)",
+"org": "JPL",
+"source": "https://herschel.caltech.edu/news/nhsc2009-012"
+}
+],
+"D13": [
+{
+"name": "Byron Tapley",
+"role": "Principal investigator",
+"org": "University of Texas Center for Space Research",
+"source": "https://en.wikipedia.org/wiki/GRACE_and_GRACE-FO"
+},
+{
+"name": "Christoph Reigber",
+"role": "Co-principal investigator",
+"org": "GeoForschungsZentrum (GFZ) Potsdam",
+"source": "https://en.wikipedia.org/wiki/GRACE_and_GRACE-FO"
+}
+],
+"G01": [
+{
+"name": "Eberhardt Rechtin",
+"role": "Proposed the \"wing concept\" for Apollo support (1965)",
+"source": "https://en.wikipedia.org/wiki/NASA_Deep_Space_Network"
+},
+{
+"name": "Richard Jaffe",
+"role": "Co-developer, CODORAC tracking system",
+"source": "https://en.wikipedia.org/wiki/History_of_the_Deep_Space_Network"
+},
+{
+"name": "Walt Victor",
+"role": "Co-developer, CODORAC tracking system",
+"source": "https://en.wikipedia.org/wiki/History_of_the_Deep_Space_Network"
+},
+{
+"name": "Susan Finley",
+"role": "Member of the team that built the network software",
+"source": "https://en.wikipedia.org/wiki/History_of_the_Deep_Space_Network"
+}
+],
+"I17": [
+{
+"name": "Scott Hensley",
+"role": "PI, VenSAR",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Anne Grete Straume-Lindner",
+"role": "Project scientist (EnVision)",
+"org": "ESA",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Lorenzo Bruzzone",
+"role": "PI, SRS (Subsurface Radar Sounder)",
+"org": "Università di Trento",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Caroline Dumoulin",
+"role": "Co-principal investigator, Radio Science and Gravity experiment",
+"org": "LPG, Université de Nantes",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Pascal Rosenblatt",
+"role": "Co-principal investigator, Radio Science and Gravity experiment",
+"org": "LPG, Université de Nantes",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Giulia Alemanno",
+"role": "Instrument lead scientist, VenSpec-M; coordinator, VenSpec suite",
+"org": "DLR Institute of Space Research",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Séverine Robert",
+"role": "Instrument lead scientist, VenSpec-H",
+"org": "Royal Belgian Institute for Space Aeronomy (BIRA-IASB)",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Emmanuel Marcq",
+"role": "Instrument lead scientist, VenSpec-U",
+"org": "LATMOS, IPSL",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Richard Ghail",
+"role": "Proposal lead author (EnVision)",
+"org": "Royal Holloway, University of London",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Colin Wilson",
+"role": "Proposal co-author (EnVision)",
+"org": "University of Oxford",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+},
+{
+"name": "Thomas Widemann",
+"role": "Proposal co-author (EnVision)",
+"org": "LESIA, Observatoire de Paris",
+"source": "https://en.wikipedia.org/wiki/EnVision"
+}
+],
+"N112": [
+{
+"name": "Derek Buzasi",
+"role": "Proposed the star-tracker asteroseismology mission (not on WIRE team)",
+"org": "Space Sciences Laboratory, UC Berkeley",
+"source": "https://en.wikipedia.org/wiki/Wide_Field_Infrared_Explorer"
+},
+{
+"name": "Perry Hacking",
+"role": "Principal investigator",
+"org": "Vanguard Research",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Tom Luchik",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Carol Lonsdale",
+"role": "Deputy project manager and co-investigator",
+"org": "IPAC",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "David Henderson",
+"role": "Science operations lead engineer",
+"org": "JPL",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Fan Fang",
+"role": "Co-investigator",
+"org": "IPAC",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Nick Gautier",
+"role": "Co-investigator (survey strategy)",
+"org": "JPL",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Paul Graf",
+"role": "Co-investigator",
+"org": "Ball Aerospace",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Terry Herter",
+"role": "Co-investigator (calibration)",
+"org": "Cornell University",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Jim Houck",
+"role": "Co-investigator",
+"org": "Cornell University",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Harvey Moseley",
+"role": "Co-investigator",
+"org": "GSFC",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "David Shupe",
+"role": "Co-investigator (simulation)",
+"org": "IPAC",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Gordon Stacey",
+"role": "Co-investigator (in-orbit checkout)",
+"org": "Cornell University",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Mike Werner",
+"role": "Co-investigator",
+"org": "IPAC",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+},
+{
+"name": "Cong Xu",
+"role": "Co-investigator",
+"org": "IPAC",
+"source": "https://www.ipac.caltech.edu/wire/team.html"
+}
+],
+"N606": [
+{
+"name": "Gerhard Schwehm",
+"role": "Project scientist, later mission manager (Rosetta)",
+"source": "https://en.wikipedia.org/wiki/Rosetta_(spacecraft)"
+},
+{
+"name": "Sylvain Lodiot",
+"role": "Spacecraft operations manager (Rosetta)",
+"org": "European Space Operations Centre",
+"source": "https://en.wikipedia.org/wiki/Rosetta_(spacecraft)"
+}
+],
+"B57": [
+{
+"name": "Amy Mainzer",
+"role": "Principal investigator",
+"org": "University of Arizona",
+"source": "https://en.wikipedia.org/wiki/NEO_Surveyor"
+},
+{
+"name": "Mark Sykes",
+"role": "Science team member",
+"org": "Planetary Science Institute",
+"source": "https://en.wikipedia.org/wiki/NEO_Surveyor"
+},
+{
+"name": "Tom Hoffman",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.nasa.gov/missions/neo-surveyor/work-is-under-way-on-nasas-next-generation-asteroid-hunter"
+},
+{
+"name": "Brian Monacelli",
+"role": "Principal optical engineer",
+"org": "JPL",
+"source": "https://www.nasa.gov/missions/neo-surveyor/work-is-under-way-on-nasas-next-generation-asteroid-hunter"
+},
+{
+"name": "Sean Carey",
+"role": "Task lead, NEO Surveyor project at IPAC",
+"org": "Caltech/IPAC",
+"source": "https://www.ipac.caltech.edu/news/new-leadership-for-the-neo-surveyor-project-at-ipac"
+},
+{
+"name": "Joe Masiero",
+"role": "Science lead, NEO Surveyor project at IPAC",
+"org": "Caltech/IPAC",
+"source": "https://www.ipac.caltech.edu/news/new-leadership-for-the-neo-surveyor-project-at-ipac"
+},
+{
+"name": "Roc Cutri",
+"role": "Former task lead/science lead, NEO Surveyor Survey Data Center",
+"org": "Caltech/IPAC",
+"source": "https://www.ipac.caltech.edu/news/new-leadership-for-the-neo-surveyor-project-at-ipac"
+},
+{
+"name": "Frank Masci",
+"role": "Lead architect, NEO Surveyor Science Data System",
+"org": "Caltech/IPAC",
+"source": "https://www.ipac.caltech.edu/news/new-leadership-for-the-neo-surveyor-project-at-ipac"
+}
+],
+"A05": [
+{
+"name": "Holger N. Toftoy",
+"role": "Conceived the Bumper program",
+"source": "https://en.wikipedia.org/wiki/RTV-G-4_Bumper"
+},
+{
+"name": "Mary Taggard",
+"role": "Bumper team member",
+"source": "https://en.wikipedia.org/wiki/RTV-G-4_Bumper"
+},
+{
+"name": "Bea Sylvester",
+"role": "Bumper team member",
+"source": "https://en.wikipedia.org/wiki/RTV-G-4_Bumper"
+},
+{
+"name": "Harold R. Turner",
+"role": "Commander, Joint Long Range Proving Ground",
+"org": "Joint Long Range Proving Ground",
+"source": "https://en.wikipedia.org/wiki/RTV-G-4_Bumper"
+}
+],
+"C02": [
+{
+"name": "James A. Westphal",
+"role": "Proposed the WFPC instrument",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Wide_Field_and_Planetary_Camera"
+},
+{
+"name": "John Trauger",
+"role": "PI, WFPC2",
+"org": "JPL",
+"source": "https://science.nasa.gov/missions/hubble/a-universal-art-form-nasas-wide-field-and-planetary-camera-2/"
+}
+],
+"B09": [
+{
+"name": "James D. Burke",
+"role": "Program manager (first five Rangers)",
+"source": "https://en.wikipedia.org/wiki/Ranger_program"
+},
+{
+"name": "Leonard R. Malling",
+"role": "Lead, camera design and construction",
+"source": "https://en.wikipedia.org/wiki/Ranger_program"
+},
+{
+"name": "Harris Schurmeier",
+"role": "Project manager (after Ranger 5)",
+"source": "https://en.wikipedia.org/wiki/Ranger_program"
+}
+],
+"D17": [
+{
+"name": "Graeme Stephens",
+"role": "Principal investigator",
+"org": "Colorado State University",
+"source": "https://www.nasa.gov/pdf/147741main_cloudsat-calipso4.pdf"
+}
+],
+"D21": [
+{
+"name": "PJ Guske",
+"role": "Project manager",
+"source": "https://essp.nasa.gov/wp-content/uploads/sites/153/2019/06/OCO-2-OnePager-R1.pdf"
+},
+{
+"name": "Ken Jucks",
+"role": "Program scientist",
+"org": "NASA HQ",
+"source": "https://essp.nasa.gov/wp-content/uploads/sites/153/2019/06/OCO-2-OnePager-R1.pdf"
+},
+{
+"name": "Charles Webb",
+"role": "Program executive",
+"org": "NASA HQ",
+"source": "https://essp.nasa.gov/wp-content/uploads/sites/153/2019/06/OCO-2-OnePager-R1.pdf"
+},
+{
+"name": "Annmarie Eldering",
+"role": "Deputy project scientist",
+"org": "JPL",
+"source": "https://science.nasa.gov/?p=276175"
+}
+],
+"D25": [
+{
+"name": "Felix Landerer",
+"role": "Project scientist (U.S.)",
+"org": "NASA/JPL",
+"source": "https://science.nasa.gov/science-research/earth-science/summary-of-the-2023-grace-follow-on-science-team-meeting/"
+},
+{
+"name": "Frank Flechtner",
+"role": "Project manager (German)",
+"org": "GFZ",
+"source": "https://science.nasa.gov/science-research/earth-science/summary-of-the-2023-grace-follow-on-science-team-meeting/"
+}
+],
+"D09": [
+{
+"name": "David J. Diner",
+"role": "PI, MISR",
+"org": "JPL",
+"source": "https://terra.nasa.gov/people/dr-david-j-diner"
+}
+],
+"N207": [
+{
+"name": "Susan van den Heever",
+"role": "Principal investigator",
+"org": "Colorado State University",
+"source": "https://incus.colostate.edu/mission/team"
+},
+{
+"name": "Derek Posselt",
+"role": "Deputy principal investigator",
+"org": "JPL",
+"source": "https://incus.colostate.edu/mission/team"
+},
+{
+"name": "Simone Tanelli",
+"role": "Project scientist",
+"org": "JPL",
+"source": "https://incus.colostate.edu/mission/team"
+},
+{
+"name": "Yunjin Kim",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://incus.colostate.edu/mission/team"
+},
+{
+"name": "Pavlos Kollias",
+"role": "Algorithm lead",
+"org": "Stony Brook University",
+"source": "https://incus.colostate.edu/mission/team"
+},
+{
+"name": "Kristen Rasmussen",
+"role": "Institutional deputy principal investigator (CSU)",
+"org": "Colorado State University",
+"source": "https://incus.colostate.edu/mission/team"
+}
+],
+"D29": [
+{
+"name": "Ralph Basillo",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://essp.nasa.gov/wp-content/uploads/sites/153/2019/06/OCO-3-OnePager-R1.pdf"
+},
+{
+"name": "Ken Jucks",
+"role": "Program scientist",
+"org": "NASA HQ",
+"source": "https://essp.nasa.gov/wp-content/uploads/sites/153/2019/06/OCO-3-OnePager-R1.pdf"
+},
+{
+"name": "Charles Webb",
+"role": "Program executive",
+"org": "NASA HQ",
+"source": "https://essp.nasa.gov/wp-content/uploads/sites/153/2019/06/OCO-3-OnePager-R1.pdf"
+}
+],
+"D05": [
+{
+"name": "Lee-Lueng Fu",
+"role": "Project scientist",
+"org": "JPL",
+"source": "https://www.earthdata.nasa.gov/news/feature-articles/double-vision"
+}
+],
+"N104": [
+{
+"name": "Michael Kokorowski",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.nasa.gov/news-release/nasas-opals-to-beam-data-from-space-via-laser"
+},
+{
+"name": "Bogdan Oaida",
+"role": "Systems engineer",
+"org": "JPL",
+"source": "https://www.nasa.gov/news-release/nasas-opals-to-beam-data-from-space-via-laser"
+}
+],
+"N704": [
+{
+"name": "Jorge Pineda",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/nasa-mission-will-study-the-cosmos-with-a-stratospheric-balloon"
+},
+{
+"name": "Jose Siles",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/nasa-mission-will-study-the-cosmos-with-a-stratospheric-balloon"
+}
+],
+"N802": [
+{
+"name": "Sam Yee",
+"role": "Principal investigator (EZIE mission)",
+"org": "Johns Hopkins Applied Physics Laboratory",
+"source": "https://science.nasa.gov/science-research/heliophysics/nasas-ezie-launching-to-study-magnetic-fingerprints-of-earths-aurora/"
+},
+{
+"name": "Nelli Mosavi-Hoyer",
+"role": "Project manager (EZIE mission)",
+"org": "Johns Hopkins Applied Physics Laboratory",
+"source": "https://science.nasa.gov/science-research/heliophysics/nasas-ezie-launching-to-study-magnetic-fingerprints-of-earths-aurora/"
+},
+{
+"name": "Larry Kepko",
+"role": "Mission scientist (EZIE mission)",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://science.nasa.gov/science-research/heliophysics/nasas-ezie-launching-to-study-magnetic-fingerprints-of-earths-aurora/"
+}
+],
+"N108": [
+{
+"name": "Riley Duren",
+"role": "Chief executive officer, Carbon Mapper",
+"org": "Carbon Mapper / University of Arizona",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/nasa-built-instrument-will-help-to-spot-greenhouse-gas-super-emitters/"
+},
+{
+"name": "James Graf",
+"role": "Director, Earth Science and Technology Directorate",
+"org": "JPL",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/nasa-built-instrument-will-help-to-spot-greenhouse-gas-super-emitters/"
+},
+{
+"name": "Charles Miller",
+"role": "JPL scientist (methane)",
+"org": "JPL",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/nasa-built-instrument-will-help-to-spot-greenhouse-gas-super-emitters/"
+}
+],
+"N814": [
+{
+"name": "Mark Swain",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Contribution_to_ARIEL_Spectroscopy_of_Exoplanets"
+}
+],
+"D37": [
+{
+"name": "Frank Webb",
+"role": "Project scientist",
+"org": "JPL",
+"source": "https://nasa.gov/earth/water-on-earth/us-germany-partnering-on-mission-to-track-earths-water-movement/"
+}
+],
+"E05": [
+{
+"name": "Robert Tjoelker",
+"role": "Co-investigator",
+"org": "JPL",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/nasa-extends-deep-space-atomic-clock-mission/"
+}
+],
+"N310": [
+{
+"name": "Michele Gates",
+"role": "Program director, Asteroid Redirect Mission",
+"org": "NASA",
+"source": "https://www.nasa.gov/news-release/white-house-nasa-to-discuss-asteroid-redirect-missions-importance-for-journey-to-mars-planetary-defense"
+},
+{
+"name": "Ben Cichy",
+"role": "Asteroid operations phase lead, robotic ARM",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://www.nasa.gov/news-release/white-house-nasa-to-discuss-asteroid-redirect-missions-importance-for-journey-to-mars-planetary-defense"
+},
+{
+"name": "Brian Muirhead",
+"role": "ARRM study lead",
+"org": "JPL",
+"source": "https://www.nasa.gov/sites/default/files/files/Muirhead-ARRM-Ref-Status-Dec-2013.pdf"
+},
+{
+"name": "Rick Manella",
+"role": "ARRM deputy study lead",
+"org": "NASA Glenn Research Center",
+"source": "https://www.nasa.gov/sites/default/files/files/Muirhead-ARRM-Ref-Status-Dec-2013.pdf"
+},
+{
+"name": "John Brophy",
+"role": "ARRM chief engineer",
+"org": "JPL",
+"source": "https://www.nasa.gov/sites/default/files/files/Muirhead-ARRM-Ref-Status-Dec-2013.pdf"
+},
+{
+"name": "Nathan Strange",
+"role": "Mission design lead",
+"org": "JPL",
+"source": "https://www.nasa.gov/sites/default/files/files/Muirhead-ARRM-Ref-Status-Dec-2013.pdf"
+},
+{
+"name": "Miguel San Martin",
+"role": "Guidance and control lead",
+"org": "JPL",
+"source": "https://www.nasa.gov/sites/default/files/files/Muirhead-ARRM-Ref-Status-Dec-2013.pdf"
+},
+{
+"name": "Brian Wilcox",
+"role": "Capture mechanism lead",
+"org": "JPL",
+"source": "https://www.nasa.gov/sites/default/files/files/Muirhead-ARRM-Ref-Status-Dec-2013.pdf"
+},
+{
+"name": "Mike Barrett",
+"role": "SEP module lead",
+"org": "NASA Glenn Research Center",
+"source": "https://www.nasa.gov/sites/default/files/files/Muirhead-ARRM-Ref-Status-Dec-2013.pdf"
+}
+],
+"N315": [
+{
+"name": "James Tuttle Keane",
+"role": "Science champion",
+"org": "JPL",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/11/endurance-spa-traverse-and-sample-return.pdf"
+},
+{
+"name": "Sonia M. Tikoo",
+"role": "Deputy science champion",
+"org": "Stanford",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/11/endurance-spa-traverse-and-sample-return.pdf"
+},
+{
+"name": "John Elliott",
+"role": "Study lead",
+"org": "JPL",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/11/endurance-spa-traverse-and-sample-return.pdf"
+}
+],
+"I13": [
+{
+"name": "James Ira Thorpe",
+"role": "Project scientist (current NASA LISA project office)",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://lisa.nasa.gov/NASA-ProjectOffice.html"
+},
+{
+"name": "Ann Hornschemeier Cardiff",
+"role": "Deputy project scientist (current NASA LISA project office)",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://lisa.nasa.gov/NASA-ProjectOffice.html"
+},
+{
+"name": "Juli Lander",
+"role": "Acting project manager (current NASA LISA project office)",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://lisa.nasa.gov/NASA-ProjectOffice.html"
+}
+],
+"N826": [
+{
+"name": "Christoph Baranec",
+"role": "Principal investigator",
+"source": "https://robo-ao.ifa.hawaii.edu/"
+},
+{
+"name": "Nicholas Law",
+"role": "Project scientist",
+"source": "https://robo-ao.ifa.hawaii.edu/"
+},
+{
+"name": "Reed Riddle",
+"role": "Software lead",
+"source": "https://robo-ao.ifa.hawaii.edu/"
+},
+{
+"name": "A. N. Ramaprakash",
+"role": "Co-investigator",
+"source": "https://robo-ao.ifa.hawaii.edu/"
+}
+],
+"N834": [
+{
+"name": "John M. Kovac",
+"role": "Co-principal investigator, BICEP2",
+"org": "Center for Astrophysics | Harvard & Smithsonian",
+"source": "https://en.wikipedia.org/wiki/BICEP2"
+},
+{
+"name": "Chao-Lin Kuo",
+"role": "Co-principal investigator, BICEP2",
+"org": "Stanford University",
+"source": "https://en.wikipedia.org/wiki/BICEP2"
+},
+{
+"name": "Jamie Bock",
+"role": "Co-principal investigator, BICEP2",
+"org": "California Institute of Technology",
+"source": "https://en.wikipedia.org/wiki/BICEP2"
+},
+{
+"name": "Clem Pryke",
+"role": "Co-principal investigator, BICEP2",
+"org": "University of Minnesota",
+"source": "https://en.wikipedia.org/wiki/BICEP2"
+},
+{
+"name": "Andrew Lange",
+"role": "Original lead, Keck Array; BICEP1 co-founder",
+"source": "https://en.wikipedia.org/wiki/BICEP2"
+}
+],
+"N806": [
+{
+"name": "Robert Preston",
+"role": "Project scientist, U.S. Space VLBI project",
+"org": "JPL",
+"source": "https://public.nrao.edu/news/radio-telescope-larger-than-earth/"
+},
+{
+"name": "Joel Smith",
+"role": "Project manager, U.S. Space VLBI project",
+"org": "JPL",
+"source": "https://public.nrao.edu/news/radio-telescope-larger-than-earth/"
+}
+],
+"N503": [
+{
+"name": "Carl Kukkonen",
+"role": "First director, Center for Space Microelectronics",
+"org": "JPL",
+"source": "https://microdevices.jpl.nasa.gov/news/mdl-a-story-of-continuous-achievement"
+},
+{
+"name": "Lew Allen",
+"role": "JPL director; co-created the Center for Space Microelectronics",
+"org": "JPL",
+"source": "https://microdevices.jpl.nasa.gov/news/mdl-a-story-of-continuous-achievement"
+},
+{
+"name": "Terry Cole",
+"role": "Chief technologist; co-created the Center for Space Microelectronics",
+"org": "JPL",
+"source": "https://microdevices.jpl.nasa.gov/news/mdl-a-story-of-continuous-achievement"
+}
+],
+"A02": [
+{
+"name": "Theodore von Kármán",
+"role": "Member, GALCIT Rocket Research Group",
+"org": "Caltech (GALCIT)",
+"source": "https://en.wikipedia.org/wiki/JATO"
+},
+{
+"name": "Jack Parsons",
+"role": "Member, GALCIT Rocket Research Group",
+"org": "Caltech (GALCIT)",
+"source": "https://en.wikipedia.org/wiki/JATO"
+},
+{
+"name": "Frank Malina",
+"role": "Member, GALCIT Rocket Research Group",
+"org": "Caltech (GALCIT)",
+"source": "https://en.wikipedia.org/wiki/JATO"
+},
+{
+"name": "Ed Forman",
+"role": "Member, GALCIT Rocket Research Group",
+"org": "Caltech (GALCIT)",
+"source": "https://en.wikipedia.org/wiki/JATO"
+},
+{
+"name": "Apollo M. O. Smith",
+"role": "Member, GALCIT Rocket Research Group",
+"org": "Caltech (GALCIT)",
+"source": "https://en.wikipedia.org/wiki/JATO"
+},
+{
+"name": "Homer Boushey",
+"role": "Test pilot (Ercoupe JATO flights)",
+"org": "US Army",
+"source": "https://en.wikipedia.org/wiki/JATO"
+},
+{
+"name": "Andrew G. Haley",
+"role": "Aerojet co-founder (secretary, later second president)",
+"org": "Aerojet",
+"source": "https://en.wikipedia.org/wiki/Aerojet"
+},
+{
+"name": "Martin Summerfield",
+"role": "Aerojet co-founder (vice-president)",
+"org": "Aerojet",
+"source": "https://en.wikipedia.org/wiki/Aerojet"
+}
+],
+"B18": [
+{
+"name": "Bill O'Neil",
+"role": "Navigation chief",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Mariner_8"
+}
+],
+"B22": [
+{
+"name": "Bruce C. Murray",
+"role": "Science team lead",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Mariner_10"
+},
+{
+"name": "Stillman C. Chase, Jr.",
+"role": "PI, infrared radiometer",
+"org": "Santa Barbara Research Center",
+"source": "https://en.wikipedia.org/wiki/Mariner_10"
+},
+{
+"name": "Giuseppe Colombo",
+"role": "Originator of the gravity-assist trajectory concept",
+"source": "https://en.wikipedia.org/wiki/Mariner_10"
+}
+],
+"B26": [
+{
+"name": "Edward C. Stone",
+"role": "Project scientist",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "Suzanne Dodd",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "Bradford Smith",
+"role": "PI, Imaging Science System",
+"org": "University of Arizona",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "G. Tyler",
+"role": "PI, Radio Science System",
+"org": "Stanford University",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "Rudolf Hanel",
+"role": "PI, Infrared Interferometer Spectrometer and Radiometer",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "A. Broadfoot",
+"role": "PI, Ultraviolet Spectrometer",
+"org": "University of Southern California",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "Norman F. Ness",
+"role": "PI, Triaxial Fluxgate Magnetometer",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "John Richardson",
+"role": "PI, Plasma Spectrometer",
+"org": "MIT",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "Stamatios Krimigis",
+"role": "PI, Low Energy Charged Particle Instrument",
+"org": "JHU/APL",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "Edward C. Stone",
+"role": "PI, Cosmic Ray System",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "James Warwick",
+"role": "PI, Planetary Radio Astronomy Investigation",
+"org": "University of Colorado",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "Arthur Lane",
+"role": "PI, Photopolarimeter System",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "William Kurth",
+"role": "PI, Plasma Wave Subsystem",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "Carl Sagan",
+"role": "Golden Record team lead",
+"source": "https://en.wikipedia.org/wiki/Voyager_1"
+},
+{
+"name": "Gary Flandro",
+"role": "Conceived the Grand Tour trajectory (1964)",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Timothy Ferris",
+"role": "Golden Record committee member",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Von R. Eshleman",
+"role": "PI (original), Radio Science System",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Herbert S. Bridge",
+"role": "PI (original), Plasma Spectrometer",
+"org": "MIT",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Rochus Eugen Vogt",
+"role": "PI (original), Cosmic Ray System",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Alan C. Cummings",
+"role": "PI, Cosmic Ray System",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Charles F. Lillie",
+"role": "PI (original), Photopolarimeter System",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Charles W. Hord",
+"role": "PI, Photopolarimeter System",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Frederick L. Scarf",
+"role": "PI (original), Plasma Wave Subsystem",
+"org": "TRW",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+},
+{
+"name": "Donald Gurnett",
+"role": "PI, Plasma Wave Subsystem",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Voyager_program"
+}
+],
+"B30": [
+{
+"name": "Michael Malin",
+"role": "PI, Mars Observer Camera",
+"org": "Arizona State University",
+"source": "https://en.wikipedia.org/wiki/Mars_Observer"
+},
+{
+"name": "David Smith",
+"role": "PI, Mars Observer Laser Altimeter",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Mars_Observer"
+},
+{
+"name": "Philip Christensen",
+"role": "PI, Thermal Emission Spectrometer",
+"org": "Arizona State University",
+"source": "https://en.wikipedia.org/wiki/Mars_Observer"
+},
+{
+"name": "Daniel McCleese",
+"role": "PI, Pressure Modulator Infrared Radiometer",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Mars_Observer"
+},
+{
+"name": "William Boynton",
+"role": "PI, Gamma Ray Spectrometer",
+"org": "University of Arizona",
+"source": "https://en.wikipedia.org/wiki/Mars_Observer"
+},
+{
+"name": "Mario Acuna",
+"role": "PI, Magnetometer and Electron Reflectometer",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Mars_Observer"
+},
+{
+"name": "G. Tyler",
+"role": "PI, Radio Science",
+"org": "Stanford University",
+"source": "https://en.wikipedia.org/wiki/Mars_Observer"
+},
+{
+"name": "Jacques Blamont",
+"role": "PI, Mars Balloon Relay",
+"org": "CNRS",
+"source": "https://en.wikipedia.org/wiki/Mars_Observer"
+}
+],
+"B34": [
+{
+"name": "David Lehman",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Deep_Space_1"
+},
+{
+"name": "Philip Varghese",
+"role": "Mission manager",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Deep_Space_1"
+},
+{
+"name": "Marc Rayman",
+"role": "Chief mission engineer and deputy mission manager",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Deep_Space_1"
+},
+{
+"name": "Robert Nelson",
+"role": "Project scientist",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Deep_Space_1"
+}
+],
+"B42": [
+{
+"name": "Rick Grammier",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)"
+},
+{
+"name": "Don Yeomans",
+"role": "Co-investigator",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)"
+},
+{
+"name": "Lucy McFadden",
+"role": "Co-investigator",
+"source": "https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)"
+}
+],
+"B50": [
+{
+"name": "Andy Klesh",
+"role": "Chief engineer",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Mars_Cube_One"
+}
+],
+"B54": [
+{
+"name": "Philip Christensen",
+"role": "PI, E-THEMIS",
+"org": "Arizona State University",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Diana Blaney",
+"role": "PI, MISE",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Elizabeth Turtle",
+"role": "PI, EIS",
+"org": "Johns Hopkins Applied Physics Laboratory",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Kurt Retherford",
+"role": "PI, Europa-UVS",
+"org": "Southwest Research Institute",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Donald Blankenship",
+"role": "PI, REASON",
+"org": "University of Texas at Austin",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Margaret Kivelson",
+"role": "Team leader, ECM magnetometer",
+"org": "University of Michigan",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Joseph Westlake",
+"role": "PI, PIMS",
+"org": "Johns Hopkins Applied Physics Laboratory",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Jim Burch",
+"role": "PI, MASPEX",
+"org": "Southwest Research Institute",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Sascha Kempf",
+"role": "PI, SUDA",
+"org": "University of Colorado Boulder",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Erwan Mazarico",
+"role": "Team leader, gravity and radio science",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+},
+{
+"name": "Matt Bray",
+"role": "High-gain antenna design lead",
+"org": "Johns Hopkins Applied Physics Laboratory",
+"source": "https://en.wikipedia.org/wiki/Europa_Clipper"
+}
+],
+"C03": [
+{
+"name": "Joseph Hunt",
+"role": "Project manager",
+"source": "https://en.wikipedia.org/wiki/Spitzer_Space_Telescope"
+},
+{
+"name": "Michael Werner",
+"role": "Project scientist",
+"source": "https://en.wikipedia.org/wiki/Spitzer_Space_Telescope"
+},
+{
+"name": "Giovanni Fazio",
+"role": "PI, IRAC",
+"org": "Center for Astrophysics, Harvard & Smithsonian",
+"source": "https://en.wikipedia.org/wiki/Spitzer_Space_Telescope"
+},
+{
+"name": "James R. Houck",
+"role": "PI, IRS",
+"org": "Cornell University",
+"source": "https://en.wikipedia.org/wiki/Spitzer_Space_Telescope"
+},
+{
+"name": "George H. Rieke",
+"role": "PI, MIPS",
+"org": "University of Arizona",
+"source": "https://en.wikipedia.org/wiki/Spitzer_Space_Telescope"
+}
+],
+"D10": [
+{
+"name": "Richard C. Willson",
+"role": "Principal investigator",
+"source": "https://en.wikipedia.org/wiki/ACRIMSAT"
+},
+{
+"name": "Ronald Zenone",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/ACRIMSAT"
+},
+{
+"name": "Roger Helizon",
+"role": "Instrument scientist, ACRIM3",
+"source": "https://en.wikipedia.org/wiki/ACRIMSAT"
+},
+{
+"name": "Nicola Scafetta",
+"role": "Co-investigator",
+"source": "https://en.wikipedia.org/wiki/ACRIMSAT"
+},
+{
+"name": "Hugh Hudson",
+"role": "Co-investigator",
+"source": "https://en.wikipedia.org/wiki/ACRIMSAT"
+},
+{
+"name": "Alexander Mordvinov",
+"role": "Co-investigator",
+"source": "https://en.wikipedia.org/wiki/ACRIMSAT"
+}
+],
+"D26": [
+{
+"name": "Simon Hook",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/ECOSTRESS"
+},
+{
+"name": "Joshua Fisher",
+"role": "Science lead",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/ECOSTRESS"
+}
+],
+"E06": [
+{
+"name": "Barbara Cohen",
+"role": "Principal investigator",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Lunar_Flashlight"
+}
+],
+"F04": [
+{
+"name": "Sarah Lundeen",
+"role": "Instrument ground data system",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Moon_Mineralogy_Mapper"
+},
+{
+"name": "Padma Varanasi",
+"role": "Mission operations",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Moon_Mineralogy_Mapper"
+}
+],
+"G02": [
+{
+"name": "Eberhardt Rechtin",
+"role": "Proposed the DSN \"wing concept\" (1965)",
+"source": "https://en.wikipedia.org/wiki/Deep_Space_Network"
+}
+],
+"G06": [
+{
+"name": "James Whitney Young",
+"role": "Astronomer; discoverer of most minor planets found at TMO",
+"source": "https://en.wikipedia.org/wiki/Table_Mountain_Observatory"
+}
+],
+"I06": [
+{
+"name": "Robert Staehle",
+"role": "Pre-project manager",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Pluto_Kuiper_Express"
+}
+],
+"I14": [
+{
+"name": "Joel Krajewski",
+"role": "Payload manager, Europa Lander pre-project",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Europa_Lander"
+}
+],
+"N208": [
+{
+"name": "Mark Adler",
+"role": "Project manager",
+"source": "https://en.wikipedia.org/wiki/Low-Density_Supersonic_Decelerator"
+}
+],
+"N302": [
+{
+"name": "Gary Flandro",
+"role": "Identified the planetary alignment enabling the Grand Tour (1964)",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Grand_Tour_program"
+},
+{
+"name": "James A. Van Allen",
+"role": "Co-chair, 1969 science study panel",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Grand_Tour_program"
+},
+{
+"name": "Gordon J. F. MacDonald",
+"role": "Co-chair, 1969 science study panel",
+"org": "University of California, Santa Barbara",
+"source": "https://en.wikipedia.org/wiki/Grand_Tour_program"
+}
+],
+"N504": [
+{
+"name": "Sunetra Mendis",
+"role": "JPL CMOS-APS research team member",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Eric_Fossum"
+},
+{
+"name": "Sabrina E. Kemeny",
+"role": "JPL CMOS-APS research team member; Photobit co-founder",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Eric_Fossum"
+}
+],
+"N827": [
+{
+"name": "Eleanor F. Helin",
+"role": "Principal investigator (original)",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Near-Earth_Asteroid_Tracking"
+},
+{
+"name": "Raymond Bambery",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Near-Earth_Asteroid_Tracking"
+},
+{
+"name": "Steven H. Pravdo",
+"role": "Co-investigator and project manager",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Near-Earth_Asteroid_Tracking"
+},
+{
+"name": "David L. Rabinowitz",
+"role": "Co-investigator",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Near-Earth_Asteroid_Tracking"
+},
+{
+"name": "Ken Lawrence",
+"role": "Co-investigator",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Near-Earth_Asteroid_Tracking"
+},
+{
+"name": "Michael Hicks",
+"role": "Co-investigator",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Near-Earth_Asteroid_Tracking"
+}
+],
+"B46": [
+{
+"name": "David Smith",
+"role": "Deputy principal investigator",
+"org": "MIT",
+"source": "https://news.mit.edu/2011/grail-launch-0908"
+},
+{
+"name": "Michael Watkins",
+"role": "Project scientist",
+"org": "JPL",
+"source": "https://news.mit.edu/2011/grail-launch-0908"
+},
+{
+"name": "Sally Ride",
+"role": "Education and public outreach lead",
+"source": "https://news.mit.edu/2011/grail-launch-0908"
+}
+],
+"D34": [
+{
+"name": "Phillip Barela",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/nisar/team"
+},
+{
+"name": "Maher Hanna",
+"role": "Mission manager",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/nisar/team"
+},
+{
+"name": "Paul Rosen",
+"role": "Project scientist",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/nisar/team"
+},
+{
+"name": "Marco Lavalle",
+"role": "Deputy project scientist",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/nisar/team"
+},
+{
+"name": "Francois Rogez",
+"role": "Navigation lead",
+"source": "https://science.nasa.gov/mission/nisar/team"
+},
+{
+"name": "Ian Joughin",
+"role": "Science team cryosphere lead",
+"org": "University of Washington",
+"source": "https://science.nasa.gov/mission/nisar/team"
+},
+{
+"name": "Paul Siqueira",
+"role": "Science team ecosystems lead",
+"org": "University of Massachusetts",
+"source": "https://science.nasa.gov/mission/nisar/team"
+},
+{
+"name": "Mark Simons",
+"role": "Science team solid Earth lead",
+"org": "Caltech",
+"source": "https://science.nasa.gov/mission/nisar/team"
+},
+{
+"name": "Thorsten Markus",
+"role": "Program scientist co-lead",
+"org": "NASA Headquarters",
+"source": "https://science.nasa.gov/mission/nisar/team"
+},
+{
+"name": "Shanna McClain",
+"role": "Program scientist co-lead",
+"org": "NASA Headquarters",
+"source": "https://science.nasa.gov/mission/nisar/team"
+}
+],
+"D30": [
+{
+"name": "Parag Vaze",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://sealevel.nasa.gov/news/197/meet-the-people-behind-the-sentinel-6-michael-freilich-spacecraft"
+},
+{
+"name": "Shailen Desai",
+"role": "Measurement system engineer",
+"org": "JPL",
+"source": "https://sealevel.nasa.gov/news/197/meet-the-people-behind-the-sentinel-6-michael-freilich-spacecraft"
+}
+],
+"D22": [
+{
+"name": "Ernesto Rodriguez",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://eospso.gsfc.nasa.gov/missions/iss-rapid-scatterometer"
+}
+],
+"C11": [
+{
+"name": "Mike Seiffert",
+"role": "Project scientist (NASA contribution)",
+"org": "JPL",
+"source": "https://www.nasa.gov/missions/euclid/euclid-mission-to-study-dark-universe-takes-first-test-images/"
+},
+{
+"name": "Giuseppe Racca",
+"role": "Project manager (ESA)",
+"org": "ESA",
+"source": "https://www.nasa.gov/missions/euclid/euclid-mission-to-study-dark-universe-takes-first-test-images/"
+},
+{
+"name": "D. Stern",
+"role": "PI, NASA Euclid science team (dark energy and gravity)",
+"org": "JPL",
+"source": "https://euclid.caltech.edu/page/us-participation"
+},
+{
+"name": "Jason Rhodes",
+"role": "PI, NASA Euclid science team (to June 2025); Euclid Founder",
+"org": "JPL",
+"source": "https://euclid.caltech.edu/page/us-participation"
+},
+{
+"name": "A. Kashlinsky",
+"role": "PI, NASA Euclid science team (infrared background)",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://euclid.caltech.edu/page/us-participation"
+},
+{
+"name": "R. Chary",
+"role": "PI, NASA Euclid science team (galaxy growth)",
+"source": "https://euclid.caltech.edu/page/us-participation"
+}
+],
+"D14": [
+{
+"name": "Moustafa T. Chahine",
+"role": "Science team leader",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Moustafa_T._Chahine"
+}
+],
+"N109": [
+{
+"name": "Mark Panning",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://www.nasa.gov/solar-system/moon/nasa-to-measure-moonquakes-with-help-from-insight-mars-mission"
+},
+{
+"name": "Philippe Lognonné",
+"role": "Co-investigator; VBB instrument lead",
+"org": "Institut de Physique du Globe de Paris",
+"source": "https://www.nasa.gov/solar-system/moon/nasa-to-measure-moonquakes-with-help-from-insight-mars-mission"
+},
+{
+"name": "Ed Miller",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.nasa.gov/solar-system/moon/nasa-to-measure-moonquakes-with-help-from-insight-mars-mission"
+}
+],
+"N105": [
+{
+"name": "Shannon Brown",
+"role": "COWVR concept originator and algorithm developer",
+"org": "JPL",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/small-but-mighty-nasa-weather-instruments-prepare-for-launch/"
+}
+],
+"N607": [
+{
+"name": "R. Gladstone",
+"role": "PI, UVS",
+"org": "Southwest Research Institute",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "L. Bruzzone",
+"role": "PI, RIME",
+"org": "Università degli Studi di Trento",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "S. Barabash",
+"role": "PI, PEP",
+"org": "Swedish Institute of Space Physics (IRF), Kiruna",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "P. Palumbo",
+"role": "PI, JANUS",
+"org": "Università degli Studi di Napoli \"Parthenope\"",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "F. Poulet",
+"role": "PI, MAJIS",
+"org": "Institut d'Astrophysique Spatiale",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "P. Hartogh",
+"role": "PI, SWI",
+"org": "Max-Planck-Institut für Sonnensystemforschung",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "H. Hussmann",
+"role": "PI, GALA",
+"org": "DLR Institut für Planetenforschung",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "M. Dougherty",
+"role": "PI, J-MAG",
+"org": "Imperial College London",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "J.-E. Wahlund",
+"role": "PI, RPWI",
+"org": "Swedish Institute of Space Physics (IRF), Uppsala",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "L. Iess",
+"role": "PI, 3GM",
+"org": "Università di Roma \"La Sapienza\"",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+},
+{
+"name": "L. Gurvits",
+"role": "PI, PRIDE",
+"org": "Joint Institute for VLBI in Europe",
+"source": "https://sci.esa.int/web/juice/-/50073-science-payload"
+}
+],
+"D18": [
+{
+"name": "Lee-Lueng Fu",
+"role": "Project scientist",
+"org": "JPL",
+"source": "https://assets.science.nasa.gov/content/dam/science/esd/earth-observer/2008/Sep_Oct08.pdf"
+}
+],
+"B10": [
+{
+"name": "Harris Schurmeier",
+"role": "Project manager",
+"source": "https://en.wikipedia.org/wiki/Ranger_program"
+},
+{
+"name": "Leonard R. Malling",
+"role": "Camera design and construction lead",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Ranger_program"
+}
+],
+"B38": [
+{
+"name": "David Lehman",
+"role": "Project manager (as of 2015)",
+"org": "JPL",
+"source": "https://www.nasa.gov/news-release/veteran-nasa-spacecraft-nears-60000th-lap-around-mars-no-pit-stops/"
+},
+{
+"name": "Jeffrey Plaut",
+"role": "Project scientist",
+"org": "JPL",
+"source": "https://www.nasa.gov/news-release/veteran-nasa-spacecraft-nears-60000th-lap-around-mars-no-pit-stops/"
+},
+{
+"name": "Steve Sanders",
+"role": "Spacecraft engineer",
+"org": "Lockheed Martin Space Systems",
+"source": "https://www.nasa.gov/news-release/veteran-nasa-spacecraft-nears-60000th-lap-around-mars-no-pit-stops/"
+}
+],
+"N807": [
+{
+"name": "Mark Swain",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Fast_Infrared_Exoplanet_Spectroscopy_Survey_Explorer"
+}
+],
+"H05": [
+{
+"name": "James Lux",
+"role": "Task manager",
+"org": "JPL",
+"source": "https://www.nasa.gov/news-release/nasa-and-homeland-security-test-radar-for-locating-disaster-victims/"
+},
+{
+"name": "John Price",
+"role": "Program manager, DHS First Responders Group",
+"org": "US Department of Homeland Security",
+"source": "https://www.nasa.gov/news-release/nasa-and-homeland-security-test-radar-for-locating-disaster-victims/"
+}
+],
+"H09": [
+{
+"name": "Leon Alkalai",
+"role": "VITAL leadership team member; manager, JPL Office of Strategic Partnerships",
+"org": "JPL",
+"source": "https://www.nasa.gov/news-release/eight-us-manufacturers-selected-to-make-nasa-covid-19-ventilator/"
+},
+{
+"name": "Tisha Wang",
+"role": "Clinical chief, UCLA Division of Pulmonary and Critical Care Medicine (simulation testing)",
+"org": "UCLA",
+"source": "https://www.nasa.gov/news-release/eight-us-manufacturers-selected-to-make-nasa-covid-19-ventilator/"
+}
+],
+"N508": [
+{
+"name": "Jacob Izraelevitz",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/venus-variable-altitude-aerobots/"
+},
+{
+"name": "Tim Lachenmeier",
+"role": "Co-investigator",
+"org": "Near Space Corporation",
+"source": "https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/venus-variable-altitude-aerobots/"
+},
+{
+"name": "Caleb Turner",
+"role": "Project lead (Near Space Corporation)",
+"org": "Near Space Corporation",
+"source": "https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/venus-variable-altitude-aerobots/"
+}
+],
+"N815": [
+{
+"name": "Dante Lauretta",
+"role": "Principal investigator",
+"org": "University of Arizona",
+"source": "https://en.wikipedia.org/wiki/OSIRIS-REx"
+},
+{
+"name": "Michael Julian Drake",
+"role": "Principal investigator (original)",
+"source": "https://en.wikipedia.org/wiki/OSIRIS-REx"
+},
+{
+"name": "Michael Daly",
+"role": "Lead instrument scientist, OLA",
+"org": "York University",
+"source": "https://en.wikipedia.org/wiki/OSIRIS-REx"
+}
+],
+"N831": [
+{
+"name": "Mylswamy Annadurai",
+"role": "Programme director",
+"org": "ISRO",
+"source": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+},
+{
+"name": "Subbiah Arunan",
+"role": "Project director",
+"org": "ISRO",
+"source": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+},
+{
+"name": "V. Kesava Raju",
+"role": "Mission director",
+"org": "ISRO",
+"source": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+},
+{
+"name": "Moumita Dutta",
+"role": "Project manager",
+"org": "ISRO",
+"source": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+},
+{
+"name": "K. Radhakrishnan",
+"role": "ISRO chairman",
+"org": "ISRO",
+"source": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+},
+{
+"name": "Nandini Harinath",
+"role": "Deputy operations director, navigation",
+"org": "ISRO",
+"source": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+},
+{
+"name": "Ritu Karidhal",
+"role": "Deputy operations director, navigation",
+"org": "ISRO",
+"source": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+}
+],
+"N601": [
+{
+"name": "Julie Bellerose",
+"role": "Spacecraft navigation team lead",
+"org": "JPL",
+"source": "https://www.nasa.gov/solar-system/asteroids/nasas-asteroid-striking-dart-mission-team-has-jpl-members/"
+},
+{
+"name": "Dan Lubey",
+"role": "LICIACube navigation lead",
+"org": "JPL",
+"source": "https://www.nasa.gov/solar-system/asteroids/nasas-asteroid-striking-dart-mission-team-has-jpl-members/"
+},
+{
+"name": "Steve Chesley",
+"role": "CNEOS impact-effects study lead",
+"org": "JPL",
+"source": "https://www.nasa.gov/solar-system/asteroids/nasas-asteroid-striking-dart-mission-team-has-jpl-members/"
+},
+{
+"name": "Shantanu Naidu",
+"role": "Radar observations lead",
+"org": "JPL",
+"source": "https://www.nasa.gov/solar-system/asteroids/nasas-asteroid-striking-dart-mission-team-has-jpl-members/"
+}
+],
+"B14": [
+{
+"name": "Jack N. James",
+"role": "Project manager, Mariner Mars project",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Jack_N._James"
+}
+],
+"B58": [
+{
+"name": "William Pomerantz",
+"role": "Head of space ventures, AeroVironment",
+"org": "AeroVironment",
+"source": "https://www.space.com/astronomy/mars/wild-new-skyfall-mars-mission-would-drop-6-scout-helicopters-onto-the-red-planet-from-the-air"
+}
+],
+"N705": [
+{
+"name": "Tim Shank",
+"role": "Co-designer; head of WHOI HADEX program",
+"org": "Woods Hole Oceanographic Institution",
+"source": "https://www.whoi.edu/news-insights/content/the-rise-of-orpheus/"
+},
+{
+"name": "Casey Machado",
+"role": "Lead engineer and co-designer",
+"org": "Woods Hole Oceanographic Institution",
+"source": "https://www.whoi.edu/news-insights/content/the-rise-of-orpheus/"
+},
+{
+"name": "Russell Smith",
+"role": "Navigation/mapping software engineer",
+"org": "JPL",
+"source": "https://www.whoi.edu/news-insights/content/the-rise-of-orpheus/"
+}
+],
+"N803": [
+{
+"name": "Steve Chien",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://ai.jpl.nasa.gov/public/projects/ase"
+},
+{
+"name": "Robert Sherwood",
+"role": "Experiment manager",
+"org": "JPL",
+"source": "https://ai.jpl.nasa.gov/public/projects/ase"
+}
+],
+"B03": [
+{
+"name": "George Ludwig",
+"role": "Cosmic ray experiment developer",
+"source": "https://en.wikipedia.org/wiki/Explorer_3"
+}
+],
+"B07": [
+{
+"name": "John Casani",
+"role": "Payload engineer",
+"source": "https://en.wikipedia.org/wiki/Pioneer_4"
+}
+],
+"B19": [
+{
+"name": "Charles Barth",
+"role": "Team lead, ultraviolet spectrometer (UVS)",
+"org": "University of Colorado LASP",
+"source": "https://en.wikipedia.org/wiki/Mariner_9"
+},
+{
+"name": "Rudolf A. Hanel",
+"role": "Team lead, infrared interferometer spectrometer (IRIS)",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Mariner_9"
+},
+{
+"name": "Gerald Neugebauer",
+"role": "Team lead, infrared radiometer (IRR)",
+"org": "California Institute of Technology",
+"source": "https://en.wikipedia.org/wiki/Mariner_9"
+}
+],
+"B23": [
+{
+"name": "Charles F. Hall",
+"role": "Project manager (directed the program at NASA Ames)",
+"org": "NASA Ames Research Center",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "B. J. O'Brien",
+"role": "TRW spacecraft team lead",
+"org": "TRW",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "Herb Lassen",
+"role": "TRW spacecraft team lead",
+"org": "TRW",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "Gary Flandro",
+"role": "Proposed the Planetary Grand Tour concept",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "Edward Smith",
+"role": "PI, helium vector magnetometer",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "Aaron Barnes",
+"role": "PI, quadrispherical plasma analyzer",
+"org": "NASA Ames Research Center",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "John Simpson",
+"role": "PI, charged particle instrument",
+"org": "University of Chicago",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "Frank B. McDonald",
+"role": "PI, cosmic ray telescope",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "James A. Van Allen",
+"role": "PI, Geiger tube telescope",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "R. Fillius",
+"role": "PI, trapped radiation detector",
+"org": "University of California San Diego",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "William Kinard",
+"role": "PI, meteoroid detectors",
+"org": "NASA Langley Research Center",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "Robert Soberman",
+"role": "PI, asteroid/meteoroid detector",
+"org": "General Electric Company",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "Darrell Judge",
+"role": "PI, ultraviolet photometer",
+"org": "University of Southern California",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "Tom Gehrels",
+"role": "PI, imaging photopolarimeter",
+"org": "University of Arizona",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+},
+{
+"name": "Andrew Ingersoll",
+"role": "PI, infrared radiometer",
+"org": "California Institute of Technology",
+"source": "https://en.wikipedia.org/wiki/Pioneer_10"
+}
+],
+"B27": [
+{
+"name": "John R. Casani",
+"role": "Project manager (first)",
+"source": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+},
+{
+"name": "Alvin Seiff",
+"role": "PI, atmospheric structure instrument (probe)",
+"org": "NASA Ames Research Center / San Jose State University Foundation",
+"source": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+},
+{
+"name": "Hasso Niemann",
+"role": "PI, neutral mass spectrometer (probe)",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+},
+{
+"name": "Ulf von Zahn",
+"role": "PI, helium abundance detector (probe)",
+"org": "University of Bonn / University of Rostock",
+"source": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+},
+{
+"name": "Boris Ragent",
+"role": "PI, nephelometer (probe)",
+"org": "NASA Ames Research Center / San Jose State University Foundation",
+"source": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+},
+{
+"name": "L. Sromovsky",
+"role": "PI, net-flux radiometer (probe)",
+"org": "University of Wisconsin",
+"source": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+},
+{
+"name": "Louis Lanzerotti",
+"role": "PI, lightning and radio emission detector / energetic particles instrument (probe)",
+"org": "Bell Laboratories",
+"source": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+},
+{
+"name": "David Atkinson",
+"role": "PI, probe radio science (Doppler wind)",
+"org": "University of Idaho",
+"source": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+}
+],
+"B35": [
+{
+"name": "Daniel McCleese",
+"role": "PI, Pressure Modulated Infrared Radiometer (PMIRR)",
+"org": "JPL/Caltech",
+"source": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
+},
+{
+"name": "Michael Malin",
+"role": "PI, Mars Color Imager (MARCI)",
+"org": "Malin Space Science Systems",
+"source": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
+},
+{
+"name": "Thomas Young",
+"role": "Chair, Mars Program Independent Assessment Team",
+"source": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
+}
+],
+"B39": [
+{
+"name": "Martin Lo",
+"role": "Trajectory design lead",
+"source": "https://en.wikipedia.org/wiki/Genesis_%28spacecraft%29"
+},
+{
+"name": "Michael Ryschkewitsch",
+"role": "Chair, Mishap Investigation Board",
+"org": "NASA",
+"source": "https://en.wikipedia.org/wiki/Genesis_%28spacecraft%29"
+}
+],
+"B47": [
+{
+"name": "Toby Owen",
+"role": "Co-investigator",
+"org": "University of Hawaii",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "Andrew Ingersoll",
+"role": "Co-investigator",
+"org": "California Institute of Technology",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "Frances Bagenal",
+"role": "Co-investigator",
+"org": "University of Colorado at Boulder",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "Candy Hansen",
+"role": "Co-investigator",
+"org": "Planetary Science Institute",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "Jack Connerney",
+"role": "PI, magnetometer (MAG)",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "Mike Janssen",
+"role": "PI, Microwave Radiometer (MWR)",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "Alberto Adriani",
+"role": "PI, JIRAM",
+"org": "Italian National Institute for Astrophysics (INAF)",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "John D. Anderson",
+"role": "PI, Gravity Science",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "Luciano Iess",
+"role": "PI, Ka-band Translator",
+"org": "Sapienza University of Rome",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "David McComas",
+"role": "PI, JADE",
+"org": "Southwest Research Institute",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "Barry Mauk",
+"role": "PI, JEDI",
+"org": "Applied Physics Laboratory",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "William Kurth",
+"role": "PI, Waves",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "G. Randall Gladstone",
+"role": "PI, UVS",
+"org": "Southwest Research Institute",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+},
+{
+"name": "Michael C. Malin",
+"role": "PI, JunoCam",
+"org": "Malin Space Science Systems",
+"source": "https://en.wikipedia.org/wiki/Juno_(spacecraft)"
+}
+],
+"B51": [
+{
+"name": "Matt Wallace",
+"role": "Project manager",
+"source": "https://en.wikipedia.org/wiki/Perseverance_%28rover%29"
+},
+{
+"name": "Keith Comeaux",
+"role": "Deputy chief engineer",
+"source": "https://en.wikipedia.org/wiki/Perseverance_%28rover%29"
+},
+{
+"name": "Ian Clark",
+"role": "Systems engineer (parachute message)",
+"org": "NASA",
+"source": "https://en.wikipedia.org/wiki/Perseverance_%28rover%29"
+},
+{
+"name": "Marc Fries",
+"role": "Co-investigator, SHERLOC",
+"org": "NASA",
+"source": "https://en.wikipedia.org/wiki/Perseverance_%28rover%29"
+}
+],
+"C08": [
+{
+"name": "Fiona A. Harrison",
+"role": "Principal investigator",
+"org": "California Institute of Technology",
+"source": "https://en.wikipedia.org/wiki/NuSTAR"
+}
+],
+"E07": [
+{
+"name": "Julie Castillo-Rogez",
+"role": "Principal investigator (science)",
+"org": "NASA JPL",
+"source": "https://en.wikipedia.org/wiki/Near-Earth_Asteroid_Scout"
+},
+{
+"name": "Les Johnson",
+"role": "Principal investigator (solar sail)",
+"org": "NASA Marshall Space Flight Center",
+"source": "https://en.wikipedia.org/wiki/Near-Earth_Asteroid_Scout"
+}
+],
+"G07": [
+{
+"name": "George Ellery Hale",
+"role": "Founder (orchestrated planning, design and construction)",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Hale_Telescope"
+},
+{
+"name": "Edwin Powell Hubble",
+"role": "Directed first light (1949)",
+"source": "https://en.wikipedia.org/wiki/Hale_Telescope"
+},
+{
+"name": "George Willis Ritchey",
+"role": "Early optical designer (left the project)",
+"source": "https://en.wikipedia.org/wiki/Hale_Telescope"
+},
+{
+"name": "Mark U. Serrurier",
+"role": "Inventor, Serrurier truss",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Hale_Telescope"
+},
+{
+"name": "John Strong",
+"role": "Inventor, aluminum mirror-coating process",
+"org": "Caltech",
+"source": "https://en.wikipedia.org/wiki/Hale_Telescope"
+}
+],
+"I11": [
+{
+"name": "Steven Majewski",
+"role": "Science team leader (Milky Way structure study)",
+"source": "https://en.wikipedia.org/wiki/Space_Interferometry_Mission"
+},
+{
+"name": "Jon Morse",
+"role": "NASA Astrophysics director who ended SIM Lite sponsorship (2010)",
+"org": "NASA",
+"source": "https://en.wikipedia.org/wiki/Space_Interferometry_Mission"
+}
+],
+"I15": [
+{
+"name": "Eric Ianson",
+"role": "NASA Mars Exploration Program director",
+"org": "NASA",
+"source": "https://en.wikipedia.org/wiki/International_Mars_Ice_Mapper_Mission"
+}
+],
+"N602": [
+{
+"name": "Nicky Fox",
+"role": "Project scientist",
+"source": "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+},
+{
+"name": "Stuart Bale",
+"role": "PI, FIELDS",
+"org": "University of California, Berkeley",
+"source": "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+},
+{
+"name": "David McComas",
+"role": "PI, IS☉IS",
+"org": "Princeton University",
+"source": "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+},
+{
+"name": "Russell Howard",
+"role": "PI, WISPR",
+"org": "Naval Research Laboratory",
+"source": "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+},
+{
+"name": "Justin Kasper",
+"role": "PI, SWEAP",
+"org": "University of Michigan / Smithsonian Astrophysical Observatory",
+"source": "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+},
+{
+"name": "Marco Velli",
+"role": "PI, HeliOSPP; Observatory scientist",
+"org": "University of California, Los Angeles / Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+}
+],
+"B15": [
+{
+"name": "Robert Leighton",
+"role": "PI, television experiment",
+"source": "https://science.nasa.gov/resource/mariner-4-television-experiment-team/"
+},
+{
+"name": "Bruce C. Murray",
+"role": "Television experiment team member",
+"org": "Caltech",
+"source": "https://science.nasa.gov/resource/mariner-4-television-experiment-team/"
+},
+{
+"name": "Robert Sharp",
+"role": "Television experiment team member",
+"org": "Caltech",
+"source": "https://science.nasa.gov/resource/mariner-4-television-experiment-team/"
+},
+{
+"name": "Robert Nathan",
+"role": "Television experiment team member",
+"org": "Jet Propulsion Laboratory",
+"source": "https://science.nasa.gov/resource/mariner-4-television-experiment-team/"
+},
+{
+"name": "Clayton La Baw",
+"role": "Television experiment team member",
+"org": "Jet Propulsion Laboratory",
+"source": "https://science.nasa.gov/resource/mariner-4-television-experiment-team/"
+},
+{
+"name": "Jack N. James",
+"role": "Project manager (Mariner Mars Project)",
+"org": "JPL",
+"source": "https://en.wikipedia.org/wiki/Jack_James_(rocket_engineer)"
+}
+],
+"B11": [
+{
+"name": "Gerard Kuiper",
+"role": "Principal investigator (Ranger imaging experiment)",
+"source": "https://lpl.arizona.edu/about/history/points-of-light/founding/missions/ranger"
+},
+{
+"name": "Ewen Whitaker",
+"role": "Impact site selection",
+"source": "https://lpl.arizona.edu/about/history/points-of-light/founding/missions/ranger"
+}
+],
+"B59": [
+{
+"name": "Darby Dyar",
+"role": "Deputy principal investigator; co-lead, Venus Emissivity Mapper (VEM)",
+"org": "Planetary Science Institute / Mount Holyoke College",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Jennifer Whitten",
+"role": "Associate deputy principal investigator",
+"org": "Center for Earth and Planetary Studies, Smithsonian Institution",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Scott Hensley",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Daniel Nunes",
+"role": "Deputy project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Rick Nybakken",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "John Brophy",
+"role": "Project system engineer",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Mark Wallace",
+"role": "Mission design manager",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Teerapat Khanampornpan",
+"role": "Mission system manager (acting)",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Linda Facto",
+"role": "Mission assurance manager",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Alessandra Babuscia",
+"role": "Telecom subsystem lead",
+"org": "JPL",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Pieter Kallemeyn",
+"role": "Chief engineer at Lockheed Martin",
+"org": "Lockheed Martin",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Josh Wood",
+"role": "Program manager at Lockheed Martin",
+"org": "Lockheed Martin",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Jerome Carron",
+"role": "Project manager at CNES",
+"org": "CNES",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Gisbert Peter",
+"role": "VEM instrument manager",
+"org": "DLR, Berlin",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Luciano Iess",
+"role": "Co-investigator",
+"org": "Sapienza University of Rome",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Bruce Campbell",
+"role": "Co-investigator",
+"org": "Center for Earth and Planetary Studies, Smithsonian Institution",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Martha Gilmore",
+"role": "Co-investigator",
+"org": "Wesleyan University",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Howard Zebker",
+"role": "Co-investigator",
+"org": "Stanford University",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Erwan Mazarico",
+"role": "Co-investigator",
+"org": "Goddard Space Flight Center",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Joann Stock",
+"role": "Co-investigator",
+"org": "Caltech",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Robert Herrick",
+"role": "Co-investigator",
+"org": "University of Alaska Fairbanks",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+},
+{
+"name": "Jeffrey Andrews-Hanna",
+"role": "Co-investigator",
+"org": "University of Arizona",
+"source": "https://science.nasa.gov/mission/veritas/overview/team/"
+}
+],
+"C04": [
+{
+"name": "Peter Friedman",
+"role": "Project scientist",
+"org": "Caltech",
+"source": "https://www.galex.caltech.edu/about/team.html"
+},
+{
+"name": "Kerry Erickson",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.galex.caltech.edu/about/team.html"
+},
+{
+"name": "Patrick Morrissey",
+"role": "Instrument scientist",
+"org": "Caltech",
+"source": "https://www.galex.caltech.edu/about/team.html"
+},
+{
+"name": "Frank Surber",
+"role": "Project engineer",
+"org": "JPL",
+"source": "https://www.galex.caltech.edu/about/team.html"
+},
+{
+"name": "Susan Neff",
+"role": "Mission scientist",
+"org": "NASA GSFC",
+"source": "https://www.galex.caltech.edu/about/team.html"
+},
+{
+"name": "David Schiminovich",
+"role": "Science operations",
+"org": "Columbia",
+"source": "https://www.galex.caltech.edu/about/team.html"
+}
+],
+"B43": [
+{
+"name": "James Graf",
+"role": "Project manager",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Richard Zurek",
+"role": "Project scientist",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Alfred McEwen",
+"role": "PI, HiRISE",
+"org": "University of Arizona",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Scott Murchie",
+"role": "PI, CRISM",
+"org": "Johns Hopkins University Applied Physics Laboratory",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Roger Phillips",
+"role": "SHARAD facility science team",
+"org": "Washington University, St. Louis",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Jeffrey Plaut",
+"role": "SHARAD facility science team",
+"org": "NASA Jet Propulsion Laboratory",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Bruce Campbell",
+"role": "SHARAD facility science team",
+"org": "Smithsonian Institution",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Maria T. Zuber",
+"role": "Team leader, gravity science",
+"org": "Massachusetts Institute of Technology",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Gerald Keating",
+"role": "Team leader, accelerometer science",
+"org": "George Washington University / NASA Langley Research Center",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Dave Senske",
+"role": "Program scientist",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+},
+{
+"name": "Ramon Depaula",
+"role": "Program executive",
+"source": "https://spaceflightnow.com/news/n0111/10mro/"
+}
+],
+"B55": [
+{
+"name": "Andy Klesh",
+"role": "Project systems engineer",
+"org": "JPL",
+"source": "https://www.nasa.gov/missions/small-satellite-missions/lunar-trailblazer/how-nasas-lunar-trailblazer-will-make-a-looping-voyage-to-the-moon"
+},
+{
+"name": "Gregory Lantoine",
+"role": "Mission design and navigation lead",
+"org": "JPL",
+"source": "https://www.nasa.gov/missions/small-satellite-missions/lunar-trailblazer/how-nasas-lunar-trailblazer-will-make-a-looping-voyage-to-the-moon"
+},
+{
+"name": "Lee Bennett",
+"role": "Operations lead",
+"org": "Caltech IPAC",
+"source": "https://www.nasa.gov/missions/small-satellite-missions/lunar-trailblazer/how-nasas-lunar-trailblazer-will-make-a-looping-voyage-to-the-moon"
+}
+],
+"B31": [
+{
+"name": "Matthew Golombek",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.middlebury.edu/stories/node/1415"
+},
+{
+"name": "Peter Smith",
+"role": "PI, Imager for Mars Pathfinder (IMP)",
+"org": "University of Arizona",
+"source": "https://tes.mars.asu.edu/PATHFINDER/Pathfinder_menu.html"
+},
+{
+"name": "Jens Martin Knudsen",
+"role": "Team lead, IMP magnetic targets",
+"org": "University of Copenhagen",
+"source": "https://tes.mars.asu.edu/PATHFINDER/Pathfinder_menu.html"
+},
+{
+"name": "Ronald Greeley",
+"role": "IMP wind sock experiment",
+"org": "Arizona State University",
+"source": "https://tes.mars.asu.edu/PATHFINDER/Pathfinder_menu.html"
+},
+{
+"name": "Robert Sullivan",
+"role": "IMP wind sock experiment",
+"org": "Arizona State University",
+"source": "https://tes.mars.asu.edu/PATHFINDER/Pathfinder_menu.html"
+}
+],
+"D23": [
+{
+"name": "Dara Entekhabi",
+"role": "Science team leader",
+"org": "MIT",
+"source": "https://news.mit.edu/index%2Ephp/2008/mapping-earths-soil-moisture"
+}
+],
+"D27": [
+{
+"name": "Eva Peral",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/a-pioneering-nasa-mini-weather-satellite-ends-its-mission"
+},
+{
+"name": "Simone Tanelli",
+"role": "Principal scientist",
+"org": "JPL",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/a-pioneering-nasa-mini-weather-satellite-ends-its-mission"
+},
+{
+"name": "Shannon Statham",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/a-pioneering-nasa-mini-weather-satellite-ends-its-mission"
+}
+],
+"D31": [
+{
+"name": "Robert O. Green",
+"role": "Principal investigator",
+"org": "NASA Jet Propulsion Laboratory",
+"source": "https://news.cornell.edu/index%2ephp/node/296076"
+},
+{
+"name": "Natalie Mahowald",
+"role": "Deputy principal investigator",
+"org": "Cornell University",
+"source": "https://news.cornell.edu/index%2ephp/node/296076"
+}
+],
+"D15": [
+{
+"name": "Michael Freilich",
+"role": "Principal investigator, SeaWinds (per article on SeaWinds/QuikSCAT)",
+"org": "Oregon State University",
+"source": "https://www.scientificamerican.com/article/seeing-the-seas-winds/"
+}
+],
+"N209": [
+{
+"name": "Ian Clark",
+"role": "Principal investigator",
+"org": "JPL",
+"source": "https://colorado.edu/event/ippw2018/aspire-test-program-overview-sonneveldt-jpl"
+},
+{
+"name": "Tom Randolph",
+"role": "Project manager",
+"source": "https://colorado.edu/event/ippw2018/aspire-test-program-overview-sonneveldt-jpl"
+},
+{
+"name": "Mark Adler",
+"role": "Project manager emeritus",
+"source": "https://colorado.edu/event/ippw2018/aspire-test-program-overview-sonneveldt-jpl"
+},
+{
+"name": "Chris Tanner",
+"role": "Parachute cognizant engineer",
+"source": "https://colorado.edu/event/ippw2018/aspire-test-program-overview-sonneveldt-jpl"
+},
+{
+"name": "Mark Ivanov",
+"role": "Flight performance",
+"org": "JPL",
+"source": "https://colorado.edu/event/ippw2018/aspire-test-program-overview-sonneveldt-jpl"
+},
+{
+"name": "Brian Hall",
+"role": "Sounding rocket lead",
+"source": "https://colorado.edu/event/ippw2018/aspire-test-program-overview-sonneveldt-jpl"
+},
+{
+"name": "Clara O'Farrell",
+"role": "Test performance / presenter",
+"org": "JPL",
+"source": "https://colorado.edu/event/ippw2018/aspire-test-program-overview-sonneveldt-jpl"
+}
+],
+"N205": [
+{
+"name": "Richard E. Hodges",
+"role": "Principal investigator",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.nasa.gov/?p=60979"
+},
+{
+"name": "Dee W. Pack",
+"role": "PI, CUMULOS secondary payload",
+"org": "The Aerospace Corporation",
+"source": "https://www.nasa.gov/?p=60979"
+},
+{
+"name": "Roger C. Hunter",
+"role": "Small Spacecraft Technology program manager",
+"org": "NASA Ames Research Center",
+"source": "https://www.nasa.gov/?p=60979"
+}
+],
+"N201": [
+{
+"name": "Paula Pingree",
+"role": "Led development of the MSPI on-board processing technique validated by COVE",
+"org": "NASA Jet Propulsion Laboratory",
+"source": "https://esto.nasa.gov/?p=938"
+}
+],
+"N701": [
+{
+"name": "Ray Baker",
+"role": "Project lead",
+"org": "NASA Jet Propulsion Laboratory",
+"source": "https://www.space.com/astronomy/moon/nasa-wants-to-use-a-fleet-of-moonfall-drones-to-scout-the-lunar-south-pole-we-believe-we-can-do-it"
+}
+],
+"N824": [
+{
+"name": "Louise Prockter",
+"role": "Principal investigator",
+"org": "Lunar and Planetary Institute / Universities Space Research Association",
+"source": "https://www.nasa.gov/feature/jpl/proposed-nasa-mission-would-visit-neptunes-curious-moon-triton"
+},
+{
+"name": "Karl Mitchell",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.nasa.gov/feature/jpl/proposed-nasa-mission-would-visit-neptunes-curious-moon-triton"
+},
+{
+"name": "William Frazier",
+"role": "Project systems engineer",
+"org": "JPL",
+"source": "https://www.nasa.gov/feature/jpl/proposed-nasa-mission-would-visit-neptunes-curious-moon-triton"
+}
+],
+"N820": [
+{
+"name": "Bobby Williams",
+"role": "Navigation team chief",
+"org": "JPL",
+"source": "https://science.nasa.gov/solar-system/asteroids/jpl-navigators-guide-near-to-historic-landing-on-asteroid-eros"
+},
+{
+"name": "Jim Miller",
+"role": "Deputy navigation team chief",
+"org": "JPL",
+"source": "https://science.nasa.gov/solar-system/asteroids/jpl-navigators-guide-near-to-historic-landing-on-asteroid-eros"
+},
+{
+"name": "Donald Yeomans",
+"role": "PI, radio science",
+"org": "JPL",
+"source": "https://science.nasa.gov/solar-system/asteroids/jpl-navigators-guide-near-to-historic-landing-on-asteroid-eros"
+}
+],
+"N832": [
+{
+"name": "Eric Hochberg",
+"role": "Principal investigator (CORAL)",
+"org": "Bermuda Institute of Ocean Sciences",
+"source": "https://www.nasa.gov/missions/airborne-science/coral/nasa-coral-mission-to-raise-reef-studies-to-new-level"
+},
+{
+"name": "Michelle Gierach",
+"role": "Project scientist (CORAL)",
+"org": "JPL",
+"source": "https://www.nasa.gov/missions/airborne-science/coral/nasa-coral-mission-to-raise-reef-studies-to-new-level"
+},
+{
+"name": "Ian McCubbin",
+"role": "Project manager (CORAL)",
+"org": "JPL",
+"source": "https://www.nasa.gov/missions/airborne-science/coral/nasa-coral-mission-to-raise-reef-studies-to-new-level"
+}
+],
+"N804": [
+{
+"name": "Tom Painter",
+"role": "Lead scientist (later CEO, Airborne Snow Observatories Inc.)",
+"org": "NASA Jet Propulsion Laboratory",
+"source": "https://spinoff.nasa.gov/node/11402"
+},
+{
+"name": "Dan Berisford",
+"role": "Flight coordinator",
+"org": "JPL",
+"source": "https://spinoff.nasa.gov/node/11402"
+}
+],
+"N828": [
+{
+"name": "Chris Ruf",
+"role": "Principal investigator",
+"org": "University of Michigan",
+"source": "https://space.umich.edu/cygnss/"
+}
+],
+"N110": [
+{
+"name": "Ryan McCormick",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.nasa.gov/cold-operable-lunar-deployable-arm-coldarm/"
+},
+{
+"name": "Jonathan Sauder",
+"role": "Point of contact",
+"source": "https://www.nasa.gov/cold-operable-lunar-deployable-arm-coldarm/"
+}
+],
+"N307": [
+{
+"name": "Ross Jones",
+"role": "Project manager",
+"source": "https://cneos.jpl.nasa.gov/news/news004.html"
+}
+],
+"I03": [
+{
+"name": "Louis Friedman",
+"role": "Program manager",
+"source": "https://www.planetary.org/articles/20170504-halleys-comet-sail-documents"
+},
+{
+"name": "Carl Berglund",
+"role": "Lead designer",
+"org": "NASA Jet Propulsion Laboratory",
+"source": "https://www.planetary.org/articles/20170504-halleys-comet-sail-documents"
+},
+{
+"name": "Bruce C. Murray",
+"role": "JPL director who supported the effort",
+"org": "JPL",
+"source": "https://www.planetary.org/articles/20170504-halleys-comet-sail-documents"
+}
+],
+"N106": [
+{
+"name": "Chad Edwards",
+"role": "Manager, Mars Relay Network Office",
+"org": "NASA Jet Propulsion Laboratory",
+"source": "https://www.nasa.gov/?p=94905"
+},
+{
+"name": "Michel Denis",
+"role": "TGO flight director",
+"org": "ESA European Space Operations Centre",
+"source": "https://www.nasa.gov/?p=94905"
+}
+],
+"N313": [
+{
+"name": "Scott Gaudi",
+"role": "Community chair",
+"org": "Ohio State University",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/04/Gaudi_HabEx_APAC_July_2017.pdf"
+},
+{
+"name": "Sara Seager",
+"role": "Community chair",
+"org": "MIT",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/04/Gaudi_HabEx_APAC_July_2017.pdf"
+},
+{
+"name": "Bertrand Mennesson",
+"role": "Center study scientist",
+"org": "JPL",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/04/Gaudi_HabEx_APAC_July_2017.pdf"
+},
+{
+"name": "Keith Warfield",
+"role": "Study manager",
+"org": "JPL",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/04/Gaudi_HabEx_APAC_July_2017.pdf"
+},
+{
+"name": "Alina Kiessling",
+"role": "Associate center scientist",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/04/Gaudi_HabEx_APAC_July_2017.pdf"
+},
+{
+"name": "Stefan Martin",
+"role": "Optics lead",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/04/Gaudi_HabEx_APAC_July_2017.pdf"
+},
+{
+"name": "Shouleh Nikzad",
+"role": "Detectors lead",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/04/Gaudi_HabEx_APAC_July_2017.pdf"
+},
+{
+"name": "Stuart Shaklan",
+"role": "Starshade and coronagraph expert",
+"source": "https://science.nasa.gov/wp-content/uploads/2023/04/Gaudi_HabEx_APAC_July_2017.pdf"
+}
+],
+"D11": [
+{
+"name": "Michael Kobrick",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://spaceflightnow.com/news/n0201/23srtm"
+},
+{
+"name": "Yunjin Kim",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://spaceflightnow.com/news/n0201/23srtm"
+},
+{
+"name": "Thomas A. Hennig",
+"role": "Program manager for SRTM at NIMA",
+"org": "National Imaging and Mapping Agency",
+"source": "https://spaceflightnow.com/news/n0201/23srtm"
+}
+],
+"D07": [
+{
+"name": "Jim Graf",
+"role": "Project manager",
+"org": "JPL",
+"source": "https://www.scp.byu.edu/mers/press1.html"
+},
+{
+"name": "David Long",
+"role": "Science team member",
+"org": "Brigham Young University",
+"source": "https://www.scp.byu.edu/mers/press1.html"
+}
+],
+"I07": [
+{
+"name": "Steven Squyres",
+"role": "Lead researcher, lander science team",
+"org": "Cornell University",
+"source": "https://news.cornell.edu/index%2Ephp/node/278154"
+},
+{
+"name": "James Bell",
+"role": "Science team member",
+"org": "Cornell University",
+"source": "https://news.cornell.edu/index%2Ephp/node/278154"
+}
+],
+"A04": [
+{
+"name": "Frank Joseph Malina",
+"role": "Proposer and co-designer",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/WAC_Corporal"
+},
+{
+"name": "Homer Joe Stewart",
+"role": "Co-designer; external ballistics",
+"source": "https://en.wikipedia.org/wiki/WAC_Corporal"
+},
+{
+"name": "P.J. Meeks",
+"role": "Project coordinator, WAC Corporal B; sounding rocket lead",
+"source": "https://en.wikipedia.org/wiki/WAC_Corporal"
+},
+{
+"name": "M.M. Mills",
+"role": "Booster lead",
+"source": "https://en.wikipedia.org/wiki/WAC_Corporal"
+},
+{
+"name": "W.A. Sandburg",
+"role": "Launcher and WAC nose lead",
+"source": "https://en.wikipedia.org/wiki/WAC_Corporal"
+},
+{
+"name": "W.B. Barry",
+"role": "Launcher and WAC nose lead",
+"source": "https://en.wikipedia.org/wiki/WAC_Corporal"
+},
+{
+"name": "S.J. Goldberg",
+"role": "Field tests lead",
+"source": "https://en.wikipedia.org/wiki/WAC_Corporal"
+}
+],
+"A08": [
+{
+"name": "Wernher von Braun",
+"role": "Director of Jupiter-C design",
+"org": "Army Ballistic Missile Agency",
+"source": "https://en.wikipedia.org/wiki/Jupiter-C"
+},
+{
+"name": "William Hayward Pickering",
+"role": "Director of Explorer 1 design and build",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Explorer_1"
+},
+{
+"name": "James A. Van Allen",
+"role": "Director of scientific instrumentation, Explorer 1",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Explorer_1"
+},
+{
+"name": "George H. Ludwig",
+"role": "Designer, cosmic-ray detector (Geiger-Müller tube), Explorer 1",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Explorer_1"
+}
+],
+"B04": [
+{
+"name": "James A. Van Allen",
+"role": "Instrumentation group lead",
+"source": "https://en.wikipedia.org/wiki/Explorer_4"
+}
+],
+"B12": [
+{
+"name": "Carl Sagan",
+"role": "Mariner R scientist",
+"source": "https://en.wikipedia.org/wiki/Mariner_2"
+}
+],
+"B16": [
+{
+"name": "John D. Anderson",
+"role": "PI, celestial mechanics",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Mariner_5"
+},
+{
+"name": "Herbert S. Bridge",
+"role": "PI, Faraday cup plasma probe",
+"org": "Massachusetts Institute of Technology",
+"source": "https://en.wikipedia.org/wiki/Mariner_5"
+},
+{
+"name": "Arvydas J. Kliore",
+"role": "PI, S-band occultation",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Mariner_5"
+},
+{
+"name": "James A. Van Allen",
+"role": "PI, trapped radiation detector",
+"org": "University of Iowa",
+"source": "https://en.wikipedia.org/wiki/Mariner_5"
+},
+{
+"name": "Edward J. Smith",
+"role": "PI, helium magnetometer",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Mariner_5"
+},
+{
+"name": "Von R. Eshleman",
+"role": "PI, two-frequency beacon receiver",
+"org": "Stanford University",
+"source": "https://en.wikipedia.org/wiki/Mariner_5"
+},
+{
+"name": "Charles A. Barth",
+"role": "PI, ultraviolet photometer",
+"org": "University of Colorado",
+"source": "https://en.wikipedia.org/wiki/Mariner_5"
+}
+],
+"B24": [
+{
+"name": "Gerald Soffen",
+"role": "Project scientist",
+"source": "https://en.wikipedia.org/wiki/Viking_2"
+},
+{
+"name": "Thomas A. Mutch",
+"role": "Imaging team leader",
+"source": "https://en.wikipedia.org/wiki/Viking_1"
+},
+{
+"name": "Patricia Straat",
+"role": "Viking scientist, labeled release experiment",
+"source": "https://en.wikipedia.org/wiki/Viking_1"
+},
+{
+"name": "Carl Sagan",
+"role": "Landing site selection scientist",
+"source": "https://en.wikipedia.org/wiki/Viking_program"
+},
+{
+"name": "James S. Martin Jr.",
+"role": "Project manager",
+"org": "NASA",
+"source": "https://www.nasa.gov/history/james-s-martin-jr/"
+},
+{
+"name": "Tom Young",
+"role": "Mission director",
+"source": "https://www.nasa.gov/history/james-s-martin-jr/"
+},
+{
+"name": "Angelo Guastaferro",
+"role": "Management operations manager",
+"source": "https://www.nasa.gov/history/james-s-martin-jr/"
+}
+],
+"B28": [
+{
+"name": "Douglas Griffith",
+"role": "Project manager",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Magellan_(spacecraft)"
+},
+{
+"name": "R. Stephen Saunders",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Magellan_(spacecraft)"
+},
+{
+"name": "Ellen Stofan",
+"role": "Deputy project scientist",
+"source": "https://en.wikipedia.org/wiki/Magellan_(spacecraft)"
+},
+{
+"name": "Elizabeth Beyer",
+"role": "Program manager",
+"org": "NASA Headquarters",
+"source": "https://en.wikipedia.org/wiki/Magellan_(spacecraft)"
+},
+{
+"name": "Joseph Boyce",
+"role": "Program scientist",
+"org": "NASA Headquarters",
+"source": "https://en.wikipedia.org/wiki/Magellan_(spacecraft)"
+},
+{
+"name": "Gordon Pettengill",
+"role": "PI, radar system",
+"org": "Massachusetts Institute of Technology",
+"source": "https://en.wikipedia.org/wiki/Magellan_(spacecraft)"
+},
+{
+"name": "Georges Balmino",
+"role": "PI, gravimetry",
+"org": "Centre National d'Etudes Spatiales",
+"source": "https://en.wikipedia.org/wiki/Magellan_(spacecraft)"
+},
+{
+"name": "Jon M. Jenkins",
+"role": "PI, radio science occultation",
+"org": "NASA Ames Research Center",
+"source": "https://en.wikipedia.org/wiki/Magellan_(spacecraft)"
+}
+],
+"B44": [
+{
+"name": "Christopher T. Russell",
+"role": "Mission team lead",
+"source": "https://en.wikipedia.org/wiki/Dawn_(spacecraft)"
+}
+],
+"B48": [
+{
+"name": "Rob Manning",
+"role": "Chief engineer",
+"source": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29"
+},
+{
+"name": "Bobak Ferdowsi",
+"role": "Flight director, landing",
+"source": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29"
+},
+{
+"name": "Vandi Verma",
+"role": "Rover operations lead",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29"
+},
+{
+"name": "David Blake",
+"role": "Developer, CheMin",
+"org": "NASA Ames Research Center",
+"source": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29"
+},
+{
+"name": "Javier Gómez-Elvira",
+"role": "Team lead, REMS",
+"org": "Spanish Astrobiology Center",
+"source": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29"
+},
+{
+"name": "Doug McCuistion",
+"role": "Program director at launch",
+"org": "NASA Planetary Science Division",
+"source": "https://en.wikipedia.org/wiki/Mars_Science_Laboratory"
+},
+{
+"name": "Roger Wiens",
+"role": "Designer, ChemCam",
+"source": "https://en.wikipedia.org/wiki/Mars_Science_Laboratory"
+},
+{
+"name": "John Grotzinger",
+"role": "Project scientist (until January 2015)",
+"org": "California Institute of Technology",
+"source": "https://www.space.com/28188-mars-rover-curiosity-new-project-scientist.html"
+},
+{
+"name": "Ashwin Vasavada",
+"role": "Project scientist (from January 2015); earlier deputy project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.space.com/28188-mars-rover-curiosity-new-project-scientist.html"
+}
+],
+"B52": [
+{
+"name": "MiMi Aung",
+"role": "Project manager",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Bob Balaram",
+"role": "Chief engineer",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Timothy Canham",
+"role": "Flight software lead and operations lead",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Håvard Fjær Grip",
+"role": "GNC lead and chief pilot",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Matt Keennon",
+"role": "Technical lead",
+"org": "AeroVironment",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Ben Pipenberg",
+"role": "Design lead",
+"org": "AeroVironment",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Chris Bang",
+"role": "Program manager, AeroVironment",
+"org": "AeroVironment",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Loay Elbasyouni",
+"role": "Lead electrical and power electronics engineer",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Josh Ravich",
+"role": "Mechanical engineering lead",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Teddy Tzanetos",
+"role": "Operations lead",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+},
+{
+"name": "Nacer Chahat",
+"role": "Antenna and telecom systems engineer",
+"source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+}
+],
+"C01": [
+{
+"name": "Jack Meadows",
+"role": "Team lead, moving-object search of rejected sources",
+"org": "Leicester University",
+"source": "https://en.wikipedia.org/wiki/IRAS"
+},
+{
+"name": "G. Neugebauer",
+"role": "Joint science team co-chairman (American)",
+"source": "https://irsa.ipac.caltech.edu/IRASdocs/exp.sup/ch13/index.html"
+},
+{
+"name": "R. van Duinen",
+"role": "Joint science team co-chairman (European)",
+"source": "https://irsa.ipac.caltech.edu/IRASdocs/exp.sup/ch13/index.html"
+},
+{
+"name": "H. J. Habing",
+"role": "Joint science team co-chairman (European, from 1982)",
+"source": "https://irsa.ipac.caltech.edu/IRASdocs/exp.sup/ch13/index.html"
+},
+{
+"name": "Gene Giberson",
+"role": "Project management co-chair",
+"source": "https://irsa.ipac.caltech.edu/IRASdocs/exp.sup/ch13/index.html"
+},
+{
+"name": "Peter Linssen",
+"role": "Project management co-chair",
+"source": "https://irsa.ipac.caltech.edu/IRASdocs/exp.sup/ch13/index.html"
+}
+],
+"C09": [
+{
+"name": "Sara Seager",
+"role": "Principal investigator",
+"org": "Massachusetts Institute of Technology",
+"source": "https://en.wikipedia.org/wiki/ASTERIA_%28spacecraft%29"
+}
+],
+"D20": [
+{
+"name": "Gary Lagerloef",
+"role": "Principal investigator, Aquarius",
+"org": "Earth & Space Research",
+"source": "https://en.wikipedia.org/wiki/SAC-D"
+}
+],
+"D36": [
+{
+"name": "David Diner",
+"role": "Principal investigator",
+"org": "Jet Propulsion Laboratory",
+"source": "https://en.wikipedia.org/wiki/Multi-Angle_Imager_for_Aerosols"
+}
+],
+"N603": [
+{
+"name": "Jason W. Barnes",
+"role": "Mission concept co-originator",
+"org": "University of Idaho",
+"source": "https://en.wikipedia.org/wiki/Dragonfly_(Titan_space_probe)"
+},
+{
+"name": "Ralph Lorenz",
+"role": "Mission concept co-originator",
+"org": "Johns Hopkins Applied Physics Laboratory",
+"source": "https://en.wikipedia.org/wiki/Dragonfly_(Titan_space_probe)"
+}
+],
+"N805": [
+{
+"name": "Junichiro Kawaguchi",
+"role": "Project manager",
+"org": "Institute of Space and Astronautical Science",
+"source": "https://en.wikipedia.org/wiki/Hayabusa"
+},
+{
+"name": "Peter Jenniskens",
+"role": "Project scientist, reentry observation campaign",
+"org": "SETI Institute",
+"source": "https://en.wikipedia.org/wiki/Hayabusa"
+}
+],
+"N817": [
+{
+"name": "Harold F. Levison",
+"role": "Principal investigator",
+"org": "Southwest Research Institute",
+"source": "https://en.wikipedia.org/wiki/Lucy_(spacecraft)"
+},
+{
+"name": "Simone Marchi",
+"role": "Deputy principal investigator",
+"org": "Southwest Research Institute",
+"source": "https://en.wikipedia.org/wiki/Lucy_(spacecraft)"
+}
+],
+"B32": [
+{
+"name": "Michael Malin",
+"role": "PI, Mars Orbiter Camera",
+"org": "Malin Space Science Systems",
+"source": "https://nssdc.gsfc.nasa.gov/planetary/marsurv.html"
+},
+{
+"name": "Phil Christensen",
+"role": "PI, Thermal Emission Spectrometer",
+"org": "Arizona State University",
+"source": "https://nssdc.gsfc.nasa.gov/planetary/marsurv.html"
+},
+{
+"name": "David Smith",
+"role": "PI, Mars Orbiter Laser Altimeter",
+"org": "Goddard Space Flight Center",
+"source": "https://nssdc.gsfc.nasa.gov/planetary/marsurv.html"
+},
+{
+"name": "G. Leonard Tyler",
+"role": "PI, radio science",
+"org": "Stanford University",
+"source": "https://nssdc.gsfc.nasa.gov/planetary/marsurv.html"
+},
+{
+"name": "Mario Acuna",
+"role": "PI, magnetometer/electron reflectometer",
+"org": "Goddard Space Flight Center",
+"source": "https://nssdc.gsfc.nasa.gov/planetary/marsurv.html"
+},
+{
+"name": "Jacques Blamont",
+"role": "PI, Mars Relay",
+"org": "Centre National d'Etudes Spatiales",
+"source": "https://nssdc.gsfc.nasa.gov/planetary/marsurv.html"
+}
+],
+"B36": [
+{
+"name": "David Paige",
+"role": "Lead, MVACS instrument package",
+"org": "UCLA",
+"source": "https://newsroom.ucla.edu/magazine/next-stop-mars"
+},
+{
+"name": "Karen McBride",
+"role": "Operations manager, MVACS science team",
+"org": "UCLA",
+"source": "https://newsroom.ucla.edu/magazine/next-stop-mars"
+},
+{
+"name": "Thomas Young",
+"role": "Chairman, Mars Program Independent Assessment Team",
+"source": "https://en.wikipedia.org/wiki/Mars_Polar_Lander"
+},
+{
+"name": "Richard Cook",
+"role": "Project manager, Mars Polar Lander",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.sciencedaily.com/releases/1999/12/991207075153.htm"
+},
+{
+"name": "Sarah Gavit",
+"role": "Project manager, Deep Space 2",
+"source": "https://www.sciencedaily.com/releases/1999/12/991207075153.htm"
+}
+],
+"B40": [
+{
+"name": "Steven Squyres",
+"role": "Principal investigator",
+"source": "https://science.nasa.gov/resource/a-celebration-of-science-from-spirit-and-opportunity"
+},
+{
+"name": "Matt Golombek",
+"role": "Project scientist",
+"source": "https://science.nasa.gov/resource/a-celebration-of-science-from-spirit-and-opportunity"
+},
+{
+"name": "Bruce Banerdt",
+"role": "Project scientist",
+"source": "https://en.wikipedia.org/wiki/Mars_Exploration_Rover"
+},
+{
+"name": "Göstar Klingelhöfer",
+"role": "Developer, MIMOS II Mössbauer spectrometer",
+"org": "Johannes Gutenberg University Mainz",
+"source": "https://en.wikipedia.org/wiki/Mars_Exploration_Rover"
+},
+{
+"name": "Ken Herkenhoff",
+"role": "Development lead, Microscopic Imager",
+"org": "U.S. Geological Survey",
+"source": "https://en.wikipedia.org/wiki/Mars_Exploration_Rover"
+}
+],
+"D32": [
+{
+"name": "Lee-Lueng Fu",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://swot.jpl.nasa.gov/people/18/lee-lueng-fu"
+},
+{
+"name": "Tamlin Pavelsky",
+"role": "Hydrology science lead",
+"source": "https://swot.jpl.nasa.gov/people/18/lee-lueng-fu"
+}
+],
+"E08": [
+{
+"name": "Bill Klipstein",
+"role": "Project manager",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.nasa.gov/missions/tech-demonstration/deep-space-optical-communications-dsoc/"
+},
+{
+"name": "Abhijit Biswas",
+"role": "Project technologist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.nasa.gov/missions/tech-demonstration/deep-space-optical-communications-dsoc/"
+}
+],
+"B08": [
+{
+"name": "James D. Burke",
+"role": "Program manager (first five Ranger spacecraft)",
+"source": "https://en.wikipedia.org/wiki/Ranger_program"
+},
+{
+"name": "Harris Schurmeier",
+"role": "Project manager (after first five missions)",
+"source": "https://en.wikipedia.org/wiki/Ranger_program"
+},
+{
+"name": "Leonard R. Malling",
+"role": "Camera design and construction lead",
+"source": "https://en.wikipedia.org/wiki/Ranger_program"
+}
+],
+"D16": [
+{
+"name": "Nathaniel Livesey",
+"role": "PI, Aura Microwave Limb Sounder",
+"org": "Jet Propulsion Laboratory",
+"source": "https://science.jpl.nasa.gov/projects/mls"
+}
+],
+"N206": [
+{
+"name": "Susan Lepri",
+"role": "Principal investigator (since January 2025)",
+"org": "University of Michigan",
+"source": "https://science.nasa.gov/blogs/sunrise/2025/06/05/nasas-sunrise-mission-reviewing-launch-date-names-new-science-lead/"
+},
+{
+"name": "Justin Kasper",
+"role": "Original mission lead",
+"source": "https://science.nasa.gov/blogs/sunrise/2025/06/05/nasas-sunrise-mission-reviewing-launch-date-names-new-science-lead/"
+}
+],
+"N813": [
+{
+"name": "Evgenya Shkolnik",
+"role": "Principal investigator",
+"org": "Arizona State University",
+"source": "https://sparcs.asu.edu/about"
+},
+{
+"name": "Shouleh Nikzad",
+"role": "Ultraviolet detector lead",
+"org": "Jet Propulsion Laboratory",
+"source": "https://sparcs.asu.edu/about"
+}
+],
+"N829": [
+{
+"name": "James Garrison",
+"role": "Principal investigator",
+"org": "Purdue University",
+"source": "https://esto.nasa.gov/invest/snoopi"
+},
+{
+"name": "Jeffrey Piepmeier",
+"role": "Co-investigator",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://esto.nasa.gov/invest/snoopi"
+},
+{
+"name": "Manuel Vega",
+"role": "Co-investigator",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://esto.nasa.gov/invest/snoopi"
+},
+{
+"name": "Rajat Bindlish",
+"role": "Co-investigator",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://esto.nasa.gov/invest/snoopi"
+},
+{
+"name": "Rashmi Shah",
+"role": "Co-investigator",
+"org": "Jet Propulsion Laboratory",
+"source": "https://esto.nasa.gov/invest/snoopi"
+},
+{
+"name": "Justin Mansell",
+"role": "Co-investigator",
+"org": "Purdue University",
+"source": "https://esto.nasa.gov/invest/snoopi"
+}
+],
+"B56": [
+{
+"name": "Subha Comandur",
+"role": "Project manager",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.nasa.gov/feature/jpl/nasa-s-trio-of-mini-rovers-will-team-up-to-explore-the-moon/"
+},
+{
+"name": "Jean-Pierre de la Croix",
+"role": "Principal investigator",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.nasa.gov/feature/jpl/nasa-s-trio-of-mini-rovers-will-team-up-to-explore-the-moon/"
+}
+],
+"N801": [
+{
+"name": "Jason Glenn",
+"role": "Principal investigator",
+"org": "NASA Goddard Space Flight Center",
+"source": "https://ntrs.nasa.gov/api/citations/20240007889/downloads/PRIMA%20SPIE%20Glenn%20v2.pdf"
+},
+{
+"name": "Margaret Meixner",
+"role": "Deputy principal investigator",
+"org": "Jet Propulsion Laboratory",
+"source": "https://ntrs.nasa.gov/api/citations/20240007889/downloads/PRIMA%20SPIE%20Glenn%20v2.pdf"
+},
+{
+"name": "Klaus Pontoppidan",
+"role": "Deputy principal investigator",
+"org": "Jet Propulsion Laboratory",
+"source": "https://ntrs.nasa.gov/api/citations/20240007889/downloads/PRIMA%20SPIE%20Glenn%20v2.pdf"
+},
+{
+"name": "Matt Bradford",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://ntrs.nasa.gov/api/citations/20240007889/downloads/PRIMA%20SPIE%20Glenn%20v2.pdf"
+},
+{
+"name": "Alexandra Pope",
+"role": "Science lead",
+"org": "University of Massachusetts",
+"source": "https://ntrs.nasa.gov/api/citations/20240007889/downloads/PRIMA%20SPIE%20Glenn%20v2.pdf"
+}
+],
+"N202": [
+{
+"name": "Steve Chien",
+"role": "JPL technical contact",
+"org": "Jet Propulsion Laboratory",
+"source": "https://ai.jpl.nasa.gov/public/projects/ipex"
+}
+],
+"N111": [
+{
+"name": "Phil Barela",
+"role": "Project manager",
+"org": "Jet Propulsion Laboratory",
+"source": "https://ntrs.nasa.gov/api/citations/20170010216/downloads/20170010216.pdf"
+},
+{
+"name": "Charley Dunn",
+"role": "Project technologist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://ntrs.nasa.gov/api/citations/20170010216/downloads/20170010216.pdf"
+},
+{
+"name": "John Ziemer",
+"role": "Payload systems engineer and thruster cognizant engineer",
+"org": "Jet Propulsion Laboratory",
+"source": "https://ntrs.nasa.gov/api/citations/20170010216/downloads/20170010216.pdf"
+},
+{
+"name": "Colleen Marrese-Reading",
+"role": "Thruster technologist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://ntrs.nasa.gov/api/citations/20170010216/downloads/20170010216.pdf"
+},
+{
+"name": "Garth Franklin",
+"role": "Integration and test lead",
+"org": "Jet Propulsion Laboratory",
+"source": "https://ntrs.nasa.gov/api/citations/20170010216/downloads/20170010216.pdf"
+},
+{
+"name": "Vlad Hruby",
+"role": "PI, microthrusters",
+"org": "Busek Co., Inc.",
+"source": "https://ntrs.nasa.gov/api/citations/20170010216/downloads/20170010216.pdf"
+},
+{
+"name": "Nathaniel Demmons",
+"role": "Micropropulsion lead",
+"org": "Busek Co., Inc.",
+"source": "https://ntrs.nasa.gov/api/citations/20170010216/downloads/20170010216.pdf"
+}
+],
+"D08": [
+{
+"name": "Timothy Liu",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.sciencedaily.com/releases/1999/06/990608071924.htm"
+}
+],
+"D24": [
+{
+"name": "Parag Vaze",
+"role": "Project manager",
+"org": "Jet Propulsion Laboratory",
+"source": "https://nesdis.noaa.gov/jason-3/team.html"
+},
+{
+"name": "Josh Willis",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://nesdis.noaa.gov/jason-3/team.html"
+},
+{
+"name": "Walid Bannoura",
+"role": "Project manager, NOAA",
+"org": "NOAA/NESDIS",
+"source": "https://nesdis.noaa.gov/jason-3/team.html"
+},
+{
+"name": "Angelo G. Wade",
+"role": "Ground systems project manager",
+"org": "NOAA/NESDIS",
+"source": "https://nesdis.noaa.gov/jason-3/team.html"
+},
+{
+"name": "John Lillibridge",
+"role": "Project scientist, NOAA",
+"org": "NOAA/NESDIS",
+"source": "https://nesdis.noaa.gov/jason-3/team.html"
+},
+{
+"name": "Eric Leuliette",
+"role": "Deputy project scientist, NOAA",
+"org": "NOAA/NESDIS",
+"source": "https://nesdis.noaa.gov/jason-3/team.html"
+},
+{
+"name": "Eric Lindstrom",
+"role": "Program scientist",
+"org": "NASA Headquarters",
+"source": "https://nesdis.noaa.gov/jason-3/team.html"
+},
+{
+"name": "Gerard Zaouche",
+"role": "Project manager, CNES",
+"org": "CNES",
+"source": "https://nesdis.noaa.gov/jason-3/team.html"
+},
+{
+"name": "Francois Parisot",
+"role": "Altimetry manager, EUMETSAT",
+"org": "EUMETSAT",
+"source": "https://nesdis.noaa.gov/jason-3/team.html"
+}
+],
+"C05": [
+{
+"name": "David Koch",
+"role": "Deputy principal investigator",
+"source": "https://science.nasa.gov/universe/exoplanets/meet-the-kepler-mission-team/"
+},
+{
+"name": "Charlie Sobeck",
+"role": "Project manager",
+"source": "https://science.nasa.gov/universe/exoplanets/meet-the-kepler-mission-team/"
+},
+{
+"name": "Steve B. Howell",
+"role": "Project scientist",
+"source": "https://science.nasa.gov/universe/exoplanets/meet-the-kepler-mission-team/"
+},
+{
+"name": "Jon Jenkins",
+"role": "Co-investigator, data analysis",
+"source": "https://science.nasa.gov/universe/exoplanets/meet-the-kepler-mission-team/"
+},
+{
+"name": "Natalie Batalha",
+"role": "Co-investigator",
+"source": "https://science.nasa.gov/universe/exoplanets/meet-the-kepler-mission-team/"
+},
+{
+"name": "Doug Caldwell",
+"role": "Instrument scientist",
+"source": "https://science.nasa.gov/universe/exoplanets/meet-the-kepler-mission-team/"
+},
+{
+"name": "Alan Gould",
+"role": "Co-investigator, education and public outreach",
+"source": "https://science.nasa.gov/universe/exoplanets/meet-the-kepler-mission-team/"
+}
+],
+"B20": [
+{
+"name": "Howard H. Haglund",
+"role": "Project manager",
+"org": "Jet Propulsion Laboratory",
+"source": "https://corpora.tika.apache.org/base/docs/govdocs1/427/427398.html"
+},
+{
+"name": "Leonard D. Jaffe",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://corpora.tika.apache.org/base/docs/govdocs1/427/427398.html"
+}
+],
+"D12": [
+{
+"name": "Lee-Lueng Fu",
+"role": "Project scientist",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.nasa.gov/news-release/long-running-nasa-cnes-ocean-satellite-takes-final-bow"
+}
+],
+"H07": [
+{
+"name": "Ali Agha",
+"role": "Team lead",
+"org": "Jet Propulsion Laboratory",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/robots-autonomously-navigate-underground-in-darpa-challenge"
+},
+{
+"name": "Joel Burdick",
+"role": "Caltech campus section lead",
+"org": "California Institute of Technology",
+"source": "https://www.nasa.gov/centers-and-facilities/jpl/robots-autonomously-navigate-underground-in-darpa-challenge"
+}
+],
+"N825": [
+{
+"name": "Christian Frankenberg",
+"role": "Principal investigator",
+"org": "California Institute of Technology / Jet Propulsion Laboratory",
+"source": "https://www.gps.caltech.edu/news-and-events/news/caltech-led-mission-to-map-greenhouse-gas-emissions-named-finalist-by-nasa"
+},
+{
+"name": "Anna Michalak",
+"role": "Deputy principal investigator",
+"org": "Carnegie Science",
+"source": "https://www.gps.caltech.edu/news-and-events/news/caltech-led-mission-to-map-greenhouse-gas-emissions-named-finalist-by-nasa"
+}
+],
+"N809": [
+{
+"name": "Phil Hinz",
+"role": "Principal investigator",
+"org": "University of Arizona",
+"source": "https://science.nasa.gov/technology/technology-highlights/bracewell-nulling-interferometry-enables-astronomers-to-see-the-glow-of-alien-stardust"
+}
+]
+}

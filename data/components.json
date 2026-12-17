@@ -1,0 +1,146 @@
+{
+ "MMRTG": {
+  "what": "Pu-238 radioisotope thermoelectric generator (about 125 W at start of mission) developed by Aerojet Rocketdyne and Teledyne Energy Systems for US DOE and NASA missions.",
+  "kind": "power"
+ },
+ "GPHS-RTG": {
+  "what": "US Pu-238 RTG design (about 300 W at start of mission) built by General Electric Space Division (later Martin Marietta, then Lockheed Martin) using GPHS fuel modules.",
+  "kind": "power"
+ },
+ "MHW-RTG": {
+  "what": "US Pu-238 RTG (about 157 W initially, SiGe thermocouples) developed for the Voyager spacecraft.",
+  "kind": "power"
+ },
+ "SNAP-19 RTG": {
+  "what": "Pu-238 radioisotope thermoelectric generator (about 30 W initially, lead telluride thermocouples) from the AEC SNAP program, built by the Martin-Marietta Nuclear Division (now Teledyne Energy Systems).",
+  "kind": "power"
+ },
+ "Radioisotope heater units": {
+  "what": "Small (about 1 W thermal) Pu-238 heat sources, about 40 g each, that keep spacecraft components warm without generating electricity.",
+  "kind": "power"
+ },
+ "RAD750 computer": {
+  "what": "Radiation-hardened single-board computer made by BAE Systems Electronics, Intelligence & Support; released 2001 and successor to the RAD6000.",
+  "kind": "computer"
+ },
+ "RAD6000 computer": {
+  "what": "Radiation-hardened computer (33 MHz, about 35 MIPS, 128 MB ECC RAM) marketed by BAE Systems, launched 1995; predecessor to the RAD750.",
+  "kind": "computer"
+ },
+ "RCA 1802 processor": {
+  "what": "RCA CMOS 8-bit microprocessor (COSMAC), sampled 1974-1975 and in production from 1976; radiation-hardened versions were built by RCA with Sandia National Laboratories.",
+  "kind": "computer"
+ },
+ "VxWorks flight software": {
+  "what": "Commercial real-time operating system from Wind River Systems, used as the flight OS on many spacecraft and rovers.",
+  "kind": "software"
+ },
+ "F Prime flight software": {
+  "what": "Open-source flight software framework developed at JPL for CubeSats, SmallSats and instruments.",
+  "kind": "software"
+ },
+ "Qualcomm Snapdragon processor": {
+  "what": "Qualcomm commercial off-the-shelf mobile system-on-chip, used here as a COTS flight processor.",
+  "kind": "computer"
+ },
+ "NSTAR ion engine": {
+  "what": "NASA Solar Technology Application Readiness (NSTAR), a 30 cm xenon gridded electrostatic ion thruster developed at NASA Glenn with Hughes and Spectrum Astro, with JPL and Moog on the feed system.",
+  "kind": "propulsion"
+ },
+ "SPT-140 Hall thruster": {
+  "what": "Solar-powered Hall-effect (stationary plasma) xenon ion thruster made by Russian OKB Fakel, qualified with NASA Glenn, SS Loral and Pratt & Whitney.",
+  "kind": "propulsion"
+ },
+ "Star 48 motor": {
+  "what": "Thiokol (now Northrop Grumman) solid rocket motor family used almost exclusively as an upper stage; the Star 48B is the PAM-D upper stage on Delta II, and PAM-S is its Shuttle payload-assist variant.",
+  "kind": "propulsion"
+ },
+ "Inertial Upper Stage (IUS)": {
+  "what": "Boeing-built two-stage solid-motor upper stage (CSD solid motors) launched by Titan or the Space Shuttle, used to boost payloads to GEO or planetary escape.",
+  "kind": "launch-vehicle-stage"
+ },
+ "Centaur upper stage": {
+  "what": "Liquid hydrogen/liquid oxygen upper stage originated by Convair (General Dynamics) with ARPA, Air Force and NASA; flown on Atlas, Titan and Vulcan.",
+  "kind": "launch-vehicle-stage"
+ },
+ "Agena upper stage": {
+  "what": "RM-81 Agena restartable upper stage and satellite bus built by Lockheed for Atlas, Thor, Thorad and Titan IIIB; 365 launched 1959 to 1987.",
+  "kind": "launch-vehicle-stage"
+ },
+ "Small Deep Space Transponder": {
+  "what": "JPL-designed 3 kg X-band uplink and X/Ka-band downlink deep-space transponder that combines receiver, command detector, telemetry modulator and exciters in one unit.",
+  "kind": "telecom"
+ },
+ "Electra UHF relay radio": {
+  "what": "Electra Proximity Link Payload, a JPL software-defined UHF relay and navigation radio for Mars orbiters, landers and rovers.",
+  "kind": "telecom"
+ },
+ "Iris radio": {
+  "what": "JPL 1.2 kg, about 0.5 U deep-space transponder for CubeSats (X-band uplink, UHF receive, X/Ka downlink).",
+  "kind": "telecom"
+ },
+ "Laser communication terminal": {
+  "what": "JPL laser (optical) communication terminals: DSOC is a deep-space laser transceiver demonstration; OPALS is a JPL laser-comm instrument tested on the ISS in 2014.",
+  "kind": "telecom"
+ },
+ "Airbag landing system": {
+  "what": "Landing system that cushions touchdown with inflated multi-lobed airbags after retro-rocket or bridle-assisted descent; developed by JPL for Mars Pathfinder and used again by the Mars Exploration Rovers.",
+  "kind": "EDL"
+ },
+ "Sky crane": {
+  "what": "Powered descent stage that lowers the rover on a bridle and then flies away; developed by JPL and used for Curiosity and Perseverance.",
+  "kind": "EDL"
+ },
+ "Disk-gap-band parachute": {
+  "what": "Supersonic disk-gap-band parachute for Mars entry, derived from the Viking Mars lander aeroshell design.",
+  "kind": "EDL"
+ },
+ "Rocker-bogie suspension": {
+  "what": "Passively sprung six-wheel suspension invented by JPL engineer Donald Bickler for Sojourner and later used on the MER, MSL and Mars 2020 rovers.",
+  "kind": "mobility"
+ },
+ "AutoNav": {
+  "what": "JPL autonomous navigation system that images known asteroids against the star background to estimate the spacecraft position without ground tracking.",
+  "kind": "navigation"
+ },
+ "Terrain-Relative Navigation": {
+  "what": "Camera-based terrain-relative guidance that matches surface features during descent to steer the lander to a precise landing site and avoid hazards; TRN is the Mars 2020 name for the Lander Vision System.",
+  "kind": "navigation"
+ },
+ "Mars Surveyor lander bus": {
+  "what": "Lockheed Martin Mars lander design: the Mars Polar Lander (1999) design, whose Mars Surveyor 2001 variant was canceled and then flown as Phoenix; the design was reused for InSight.",
+  "kind": "bus"
+ },
+ "Proteus bus": {
+  "what": "CNES-led standard 500 kg-class LEO satellite platform, built by Aerospatiale and later Thales Alenia Space.",
+  "kind": "bus"
+ },
+ "LEOStar-2 bus": {
+  "what": "Orbital Sciences multi-mission modular LEO satellite bus, now sold by Northrop Grumman.",
+  "kind": "bus"
+ },
+ "Ball BCP-2000 / Ball Configurable Platform bus": {
+  "what": "Ball Aerospace family of configurable small-satellite buses; the BCP-2000 is the larger member of the family.",
+  "kind": "bus"
+ },
+ "Ranger bus": {
+  "what": "JPL Ranger spacecraft bus in Block I, II and III configurations; the Mariner probes were derived from it.",
+  "kind": "bus"
+ },
+ "JPL imaging spectrometers of AVIRIS heritage (M3, EMIT, HVM3, MISE and others)": {
+  "what": "JPL imaging spectrometer family descended from the AVIRIS airborne instrument design.",
+  "kind": "instrument-heritage"
+ },
+ "Advanced Microwave Radiometer (AMR)": {
+  "what": "JPL-provided microwave radiometer that measures water vapour path delay to correct radar altimeter data.",
+  "kind": "instrument-heritage"
+ },
+ "Microwave inter-satellite ranging (KBR / LGRS)": {
+  "what": "Microwave inter-satellite ranging system that measures the change in distance between two spacecraft to map gravity; GRACE's system was reused for GRAIL and GRACE-FO.",
+  "kind": "instrument-heritage"
+ },
+ "BlackJack GPS receiver": {
+  "what": "JPL GPS science receivers for precise orbit determination and radio occultation; TriG is the follow-on to BlackJack.",
+  "kind": "navigation"
+ }
+}

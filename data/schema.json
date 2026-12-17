@@ -1,0 +1,506 @@
+{
+ "_readme": "Every entry here becomes a filter, a colour-by option, a chart axis, a table column and a compare row. To add a new vector: put the value on records in missions.json under a new key, then add one entry here. type: enum | tags | number | text | date. 'derive' names a function in js/data.js for computed fields. 'thread': true lists the field in the Threads view (things shared between missions).",
+ "fields": [
+  {
+   "key": "cat",
+   "label": "Category",
+   "type": "enum",
+   "group": "What",
+   "facet": true,
+   "color": true,
+   "table": true,
+   "labels": {
+    "ARMY": "Army-era rocketry",
+    "PLAN": "Lunar & planetary",
+    "ASTRO": "Astrophysics",
+    "EARTH": "Earth science",
+    "SMALL": "Small spacecraft & tech demos",
+    "INSTR": "Instruments on other missions",
+    "GND": "Ground systems",
+    "NONSPACE": "Robotics, airborne & other",
+    "CXL": "Cancelled & concept"
+   },
+   "colors": {
+    "ARMY": "#c9a36a",
+    "PLAN": "#ff8a5b",
+    "ASTRO": "#b79cff",
+    "EARTH": "#4fd1c5",
+    "SMALL": "#f2d16b",
+    "INSTR": "#7fb7ff",
+    "GND": "#9aa6b2",
+    "NONSPACE": "#e58fb7",
+    "CXL": "#7a8090"
+   }
+  },
+  {
+   "key": "type",
+   "label": "Mission type",
+   "type": "enum",
+   "group": "What",
+   "facet": true,
+   "color": true,
+   "table": true
+  },
+  {
+   "key": "program",
+   "label": "Program line",
+   "type": "enum",
+   "group": "What",
+   "facet": true,
+   "thread": true
+  },
+  {
+   "key": "targets",
+   "label": "Target body",
+   "type": "tags",
+   "group": "Where",
+   "facet": true,
+   "table": true,
+   "thread": true
+  },
+  {
+   "key": "reach",
+   "label": "Farthest reach",
+   "type": "enum",
+   "derive": "reach",
+   "group": "Where",
+   "facet": true,
+   "color": true,
+   "order": [
+    "Ground",
+    "Suborbital",
+    "Earth orbit",
+    "Moon",
+    "Lagrange & near-Earth",
+    "Venus",
+    "Mars",
+    "Mercury",
+    "Sun",
+    "Asteroids & comets",
+    "Jupiter",
+    "Saturn",
+    "Uranus",
+    "Neptune",
+    "Interstellar"
+   ]
+  },
+  {
+   "key": "regime",
+   "label": "Orbit regime",
+   "type": "enum",
+   "group": "Where",
+   "facet": true,
+   "color": true,
+   "table": true
+  },
+  {
+   "key": "role",
+   "label": "JPL role",
+   "type": "enum",
+   "group": "Who",
+   "facet": true,
+   "color": true,
+   "table": true,
+   "order": [
+    "Lead",
+    "Lead (external PI)",
+    "Partner",
+    "Instrument",
+    "Nav/DSN support",
+    "Technology",
+    "Non-space"
+   ],
+   "colors": {
+    "Lead": "#ffc857",
+    "Lead (external PI)": "#ff8a5b",
+    "Partner": "#4fd1c5",
+    "Instrument": "#7fb7ff",
+    "Nav/DSN support": "#9aa6b2",
+    "Technology": "#b79cff",
+    "Non-space": "#e58fb7"
+   }
+  },
+  {
+   "key": "lead",
+   "label": "Lead institution",
+   "type": "enum",
+   "group": "Who",
+   "facet": false,
+   "table": false,
+   "thread": true
+  },
+  {
+   "key": "contractor",
+   "label": "Spacecraft builder",
+   "type": "enum",
+   "group": "Who",
+   "facet": true,
+   "thread": true
+  },
+  {
+   "key": "partners",
+   "label": "Partners",
+   "type": "tags",
+   "group": "Who",
+   "facet": true,
+   "thread": true
+  },
+  {
+   "key": "director",
+   "label": "JPL director at launch",
+   "type": "enum",
+   "derive": "director",
+   "group": "Who",
+   "facet": true,
+   "color": true
+  },
+  {
+   "key": "outcome",
+   "label": "Outcome",
+   "type": "enum",
+   "group": "How it went",
+   "facet": true,
+   "color": true,
+   "table": true,
+   "order": [
+    "Success",
+    "Partial success",
+    "Failure",
+    "In flight",
+    "In development",
+    "Cancelled",
+    "Never flown",
+    "Not applicable"
+   ],
+   "colors": {
+    "Success": "#7ee0a1",
+    "Partial success": "#f2d16b",
+    "Failure": "#ff5a4d",
+    "In flight": "#6ec8ff",
+    "In development": "#b79cff",
+    "Cancelled": "#7a8090",
+    "Never flown": "#a08f7d",
+    "Not applicable": "#59607a"
+   }
+  },
+  {
+   "key": "science",
+   "label": "Science return",
+   "type": "enum",
+   "group": "How it went",
+   "facet": true,
+   "color": true,
+   "order": [
+    "Exceeded",
+    "Met",
+    "Partial",
+    "None",
+    "Pending",
+    "Not applicable"
+   ],
+   "colors": {
+    "Exceeded": "#ffc857",
+    "Met": "#7ee0a1",
+    "Partial": "#f2a65b",
+    "None": "#ff5a4d",
+    "Pending": "#6ec8ff",
+    "Not applicable": "#59607a"
+   }
+  },
+  {
+   "key": "status",
+   "label": "Status, Dec 2026",
+   "type": "enum",
+   "group": "How it went",
+   "facet": true,
+   "color": true,
+   "table": true,
+   "colors": {
+    "Operating": "#6ec8ff",
+    "Operating (extended mission)": "#ffc857",
+    "In cruise": "#8fe3ff",
+    "Awaiting launch": "#c9b8ff",
+    "In development": "#b79cff",
+    "Ended (completed)": "#7ee0a1",
+    "Ended (failed)": "#ff5a4d",
+    "Lost": "#ff7a59",
+    "Cancelled": "#7a8090",
+    "Concept only": "#8d93a6",
+    "Retired": "#a9b49a",
+    "Ongoing (facility/service)": "#4fd1c5"
+   }
+  },
+  {
+   "key": "alive",
+   "label": "Alive today",
+   "type": "enum",
+   "derive": "alive",
+   "group": "How it went",
+   "facet": true,
+   "color": true,
+   "colors": {
+    "Alive": "#6ec8ff",
+    "Not yet flown": "#b79cff",
+    "Gone": "#7a8090"
+   }
+  },
+  {
+   "key": "phase",
+   "label": "Lifecycle phase",
+   "type": "enum",
+   "group": "How it went",
+   "facet": true,
+   "color": true,
+   "order": [
+    "Pre-Phase A (concept)",
+    "Phase A",
+    "Phase B",
+    "Phase C",
+    "Phase D",
+    "Phase E (prime)",
+    "Phase E (extended)",
+    "Phase F / ended",
+    "Cancelled before launch",
+    "Not applicable"
+   ]
+  },
+  {
+   "key": "decade",
+   "label": "Decade",
+   "type": "enum",
+   "derive": "decade",
+   "group": "When",
+   "facet": true,
+   "color": true
+  },
+  {
+   "key": "powerSource",
+   "label": "Power source",
+   "type": "enum",
+   "group": "Hardware",
+   "facet": true,
+   "color": true,
+   "thread": true
+  },
+  {
+   "key": "vehicleFamily",
+   "label": "Launch vehicle family",
+   "type": "enum",
+   "group": "Hardware",
+   "facet": true,
+   "color": true,
+   "thread": true
+  },
+  {
+   "key": "vehicle",
+   "label": "Launch vehicle",
+   "type": "enum",
+   "group": "Hardware",
+   "table": true,
+   "thread": true
+  },
+  {
+   "key": "bus",
+   "label": "Bus / design heritage",
+   "type": "enum",
+   "group": "Hardware",
+   "thread": true
+  },
+  {
+   "key": "components",
+   "label": "Components",
+   "type": "tags",
+   "sub": "name",
+   "group": "Hardware",
+   "thread": true
+  },
+  {
+   "key": "instruments",
+   "label": "Instruments",
+   "type": "tags",
+   "sub": "name",
+   "group": "Hardware",
+   "thread": true
+  },
+  {
+   "key": "pi",
+   "label": "Principal investigator",
+   "short": "PI",
+   "type": "tags",
+   "derive": "pi",
+   "group": "Who",
+   "table": true,
+   "thread": true
+  },
+  {
+   "key": "pm",
+   "label": "Project manager",
+   "type": "tags",
+   "derive": "pm",
+   "group": "Who",
+   "thread": true
+  },
+  {
+   "key": "people",
+   "label": "People",
+   "type": "tags",
+   "sub": "name",
+   "group": "Who",
+   "thread": true
+  },
+  {
+   "key": "conf",
+   "label": "Source confidence",
+   "type": "enum",
+   "group": "Provenance",
+   "facet": true,
+   "color": true,
+   "table": true,
+   "labels": {
+    "V": "V: checked on a primary source",
+    "R": "R: reference / secondary source",
+    "G": "G: GAO or OIG figure",
+    "U": "U: unverified"
+   },
+   "colors": {
+    "V": "#7ee0a1",
+    "G": "#ffc857",
+    "R": "#7fb7ff",
+    "U": "#ff7a59"
+   }
+  },
+  {
+   "key": "origin",
+   "label": "Record origin",
+   "type": "enum",
+   "group": "Provenance",
+   "facet": true,
+   "labels": {
+    "catalog-ed1": "Catalog, edition 1",
+    "research-pass": "Added by research pass"
+   }
+  },
+  {
+   "key": "year",
+   "label": "Launch / start year",
+   "type": "number",
+   "derive": "year",
+   "axis": true,
+   "table": true,
+   "fmt": "year"
+  },
+  {
+   "key": "mass",
+   "label": "Launch mass",
+   "unit": "kg",
+   "type": "number",
+   "axis": true,
+   "log": true,
+   "table": true
+  },
+  {
+   "key": "dryMass",
+   "label": "Dry mass",
+   "unit": "kg",
+   "type": "number",
+   "axis": true,
+   "log": true
+  },
+  {
+   "key": "powerW",
+   "label": "Power",
+   "unit": "W",
+   "type": "number",
+   "axis": true,
+   "log": true
+  },
+  {
+   "key": "cost",
+   "label": "Cost (as reported, not inflation-adjusted)",
+   "short": "Cost",
+   "unit": "US$M",
+   "type": "number",
+   "axis": true,
+   "log": true,
+   "table": true,
+   "better": "low"
+  },
+  {
+   "key": "years",
+   "label": "Years of operation",
+   "short": "Years operated",
+   "unit": "yr",
+   "type": "number",
+   "derive": "years",
+   "axis": true,
+   "table": true,
+   "better": "high"
+  },
+  {
+   "key": "designLifeY",
+   "label": "Design life",
+   "unit": "yr",
+   "type": "number",
+   "derive": "designLifeY",
+   "axis": true
+  },
+  {
+   "key": "longevity",
+   "label": "Lived x times its design life",
+   "short": "Longevity ratio",
+   "unit": "x",
+   "type": "number",
+   "derive": "longevity",
+   "axis": true,
+   "log": true,
+   "better": "high"
+  },
+  {
+   "key": "lightMin",
+   "label": "Reach: one-way light-time (closest approach to Earth, approx.)",
+   "short": "Light-time",
+   "unit": "min",
+   "type": "number",
+   "derive": "lightMin",
+   "axis": true,
+   "log": true,
+   "better": "high"
+  },
+  {
+   "key": "nInstr",
+   "label": "Instruments listed",
+   "unit": "",
+   "type": "number",
+   "derive": "nInstr",
+   "axis": true
+  },
+  {
+   "key": "nComp",
+   "label": "Components listed",
+   "unit": "",
+   "type": "number",
+   "derive": "nComp",
+   "axis": true
+  },
+  {
+   "key": "nFirsts",
+   "label": "Firsts claimed",
+   "unit": "",
+   "type": "number",
+   "derive": "nFirsts",
+   "axis": true,
+   "better": "high"
+  },
+  {
+   "key": "costPerKg",
+   "label": "Cost per launched kg",
+   "short": "Cost per kg",
+   "unit": "US$M/kg",
+   "type": "number",
+   "derive": "costPerKg",
+   "axis": true,
+   "log": true,
+   "better": "low"
+  }
+ ]
+}

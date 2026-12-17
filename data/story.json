@@ -1,0 +1,225 @@
+[
+ {
+  "id": "origins",
+  "from": 1936,
+  "to": 1944.4,
+  "kicker": "1936 to 1943",
+  "title": "A dry riverbed",
+  "r": 2.2,
+  "body": [
+   "Halloween, 1936. A handful of Caltech graduate students and local rocket enthusiasts haul a small motor into the Arroyo Seco, a dry wash north of Pasadena, and try to light it. Frank Malina, Jack Parsons and Ed Forman work under Theodore von Kármán's aeronautics laboratory, GALCIT. Rockets belong to pulp magazines, not universities, so they give their work a more respectable name: jet propulsion.",
+   "Their first product never leaves the air we breathe: JATO units, bottled thunder that shoves heavily loaded aircraft off the runway. On this part of the dial nothing escapes the innermost ring. Not yet."
+  ],
+  "ids": [
+   "A01",
+   "A02"
+  ]
+ },
+ {
+  "id": "army",
+  "from": 1944.4,
+  "to": 1957.9,
+  "kicker": "1944 to 1957",
+  "title": "The Army's laboratory",
+  "r": 2.6,
+  "body": [
+   "Army Ordnance money turns the project into the Jet Propulsion Laboratory, and the laboratory builds missiles. Private A flies 24 times in December 1944. A year later the WAC Corporal sounding rocket climbs to about 72 km over White Sands, up to the thin edge where the sky goes dark. Corporal and Sergeant follow as tactical weapons.",
+   "The weapons are not the inheritance. Guidance, telemetry and tracking are: the craft of steering a machine you can no longer see, and hearing it whisper back. Microlock, the lab's radio tracking system, is ready and waiting when a satellite needs it."
+  ],
+  "ids": [
+   "A03",
+   "A04",
+   "A06",
+   "A07",
+   "A08"
+  ]
+ },
+ {
+  "id": "explorer",
+  "from": 1957.9,
+  "to": 1960.9,
+  "kicker": "1958 to 1960",
+  "title": "First light in orbit",
+  "r": 3,
+  "body": [
+   "Sputnik crosses the sky, and JPL answers with a 14 kg satellite and the upper stages to carry it. Explorer 1 reaches orbit on 31 January 1958, and its Geiger counter finds a belt of radiation wrapped around the planet, the one that now carries James Van Allen's name. Space, it turns out, is not empty. Two of the first five Explorers never reach orbit.",
+   "In December 1958 the laboratory passes from the Army to a brand-new civilian agency called NASA. The same year it begins building the tracking stations that become the Deep Space Network, great dishes spaced around the globe so that as the Earth turns, one of them is always listening."
+  ],
+  "ids": [
+   "B01",
+   "B07",
+   "G01"
+  ]
+ },
+ {
+  "id": "learning",
+  "from": 1960.9,
+  "to": 1968.9,
+  "kicker": "1961 to 1968",
+  "title": "Six failures, then the Moon",
+  "r": 4.2,
+  "body": [
+   "Ranger has one job: fly cameras straight into the Moon and keep filming all the way down. The first six attempts fail, stranded in Earth orbit, sailing past the Moon, or arriving with dead cameras. Ranger 7 works in July 1964 and sends home the first close American pictures of the lunar surface.",
+   "In between, Mariner 2 sweeps past Venus on 14 December 1962, the first successful visit to another planet, and Mariner 4 returns the first close-up pictures of another world when it passes Mars in July 1965. Surveyor then soft-lands on the Moon five times in seven tries. The red crosses on this stretch of the dial are the price of learning how to leave."
+  ],
+  "ids": [
+   "B10",
+   "B11",
+   "B13",
+   "B15",
+   "B20"
+  ]
+ },
+ {
+  "id": "grandtour",
+  "from": 1968.9,
+  "to": 1978.9,
+  "kicker": "1969 to 1978",
+  "title": "The grand tour",
+  "r": 1.5,
+  "body": [
+   "Mariner 9 becomes the first spacecraft to orbit another planet in November 1971, then waits out a global dust storm until the face of Mars rises out of the haze. Mariner 10 borrows Venus's gravity to reach Mercury, the first gravity assist. JPL builds and flies the Viking orbiters that carry Langley's landers to Mars in 1976.",
+   "Then, in the late summer of 1977, two spacecraft leave for Jupiter and Saturn and never turn back. Follow their lines outward: Voyager 2 goes on to Uranus and Neptune, and both cross into interstellar space, the dark between the stars. They are still transmitting."
+  ],
+  "ids": [
+   "B19",
+   "B22",
+   "B24",
+   "B25",
+   "B26"
+  ],
+  "sweep": 2030,
+  "dist": 2.5,
+  "pol": 0.8
+ },
+ {
+  "id": "gap",
+  "from": 1978.9,
+  "to": 1989.3,
+  "kicker": "1978 to 1989",
+  "title": "Eleven quiet years",
+  "r": 2.6,
+  "body": [
+   "Between Voyager 1 in September 1977 and Magellan in May 1989, JPL launches no new planetary spacecraft. A mission to meet Halley's Comet goes unfunded, the Venus radar orbiter VOIR is cancelled and later reborn as Magellan, and Galileo waits on the ground until 1989.",
+   "So the lab turns its eyes down and out instead. Seasat carries the first civilian imaging radar in 1978 and dies of a short circuit after 105 days. Radars ride the Shuttle, and in 1983 IRAS surveys the infrared sky, a sky no eye had ever seen. Far from home, the Voyagers keep the planetary program alive on their own."
+  ],
+  "ids": [
+   "D01",
+   "D02",
+   "C01",
+   "I03",
+   "I02"
+  ]
+ },
+ {
+  "id": "flagships",
+  "from": 1989.3,
+  "to": 1999.99,
+  "kicker": "1989 to 1999",
+  "title": "Big ships, then small ones",
+  "r": 4.6,
+  "body": [
+   "Magellan lifts the clouds off Venus with radar. Galileo reaches Jupiter in 1995 and drops a probe into the giant's atmosphere. Cassini leaves for Saturn in 1997. But Mars Observer falls silent in August 1993, just before it is due to enter orbit.",
+   "The answer is faster, better, cheaper. Mars Pathfinder bounces to a stop inside a cocoon of airbags on 4 July 1997 and releases the first Mars rover. Two years later the approach breaks: Mars Climate Orbiter is lost to a units mix-up in September 1999, and Mars Polar Lander vanishes that December."
+  ],
+  "ids": [
+   "B28",
+   "B27",
+   "B30",
+   "B31",
+   "B33",
+   "B35",
+   "B36"
+  ]
+ },
+ {
+  "id": "water",
+  "from": 2000,
+  "to": 2012.99,
+  "kicker": "2000 to 2012",
+  "title": "Follow the water",
+  "r": 4.6,
+  "body": [
+   "The rebuilt Mars program moves in careful steps: Odyssey in orbit in 2001, the twin rovers Spirit and Opportunity in 2004, Mars Reconnaissance Orbiter in 2006, Phoenix on the arctic plain in 2008. Opportunity, planned for 90 Martian days, keeps working for more than 14 years.",
+   "Cassini settles into orbit around Saturn in 2004. Spitzer opens the infrared sky and Kepler begins counting planets around other suns. In August 2012 a rocket-powered sky crane lowers the one-tonne Curiosity rover on cables into Gale Crater, a landing that reads like science fiction and works the first time. Look at how many lines crowd the Mars ring in these years."
+  ],
+  "ids": [
+   "B38",
+   "B40",
+   "B41",
+   "B43",
+   "B45",
+   "C03",
+   "B48"
+  ]
+ },
+ {
+  "id": "home",
+  "from": 1991,
+  "to": 2026.99,
+  "kicker": "1978 to today",
+  "title": "The home planet",
+  "r": 1.9,
+  "filter": {
+   "cat": [
+    "EARTH"
+   ]
+  },
+  "body": [
+   "Half of what JPL flies never leaves Earth orbit, because the strangest and most complicated world anyone has found is the one underfoot. TOPEX/Poseidon began a sea-level record in 1992 that the Jason series, Sentinel-6 Michael Freilich and now Sentinel-6B have continued. A Shuttle radar mapped most of the land surface in eleven days in 2000. The GRACE twins weighed ice sheets and aquifers from orbit.",
+   "The Orbiting Carbon Observatory never reached orbit in 2009 because its launch fairing failed to separate; its replacement, OCO-2, has flown since 2014. SWOT surveys rivers and lakes. NISAR, the first satellite built jointly by NASA and ISRO, launched from India on 30 July 2025."
+  ],
+  "ids": [
+   "D05",
+   "D11",
+   "D13",
+   "D19",
+   "D21",
+   "D32",
+   "D34"
+  ]
+ },
+ {
+  "id": "small",
+  "from": 2013,
+  "to": 2024.99,
+  "kicker": "2013 to 2024",
+  "title": "Small, and far",
+  "r": 4.4,
+  "body": [
+   "Two 6U CubeSats, MarCO-A and MarCO-B, follow InSight to Mars in 2018 and relay its landing home, the first CubeSats to leave Earth orbit. On 19 April 2021 the Ingenuity helicopter rises from the floor of Jezero Crater, the first powered flight on another planet, and then flies 71 more times.",
+   "Perseverance begins caching Mars samples. Psyche leaves for a metal asteroid in 2023 on electric thrusters, and Europa Clipper leaves for Jupiter in October 2024."
+  ],
+  "ids": [
+   "B50",
+   "B49",
+   "B51",
+   "B52",
+   "B53",
+   "B54",
+   "C09"
+  ]
+ },
+ {
+  "id": "pressure",
+  "from": 2025,
+  "to": 2034.5,
+  "kicker": "2025 to 2026, and next",
+  "title": "A laboratory under pressure",
+  "r": 4.2,
+  "body": [
+   "In January 2025 the Eaton Fire forces the evacuation of the lab. Lunar Trailblazer is lost a day after launch. In October 2025 JPL cuts about 550 jobs, and in January 2026 Congress ends funding for Mars Sample Return, leaving Perseverance's sealed tubes without a ride home.",
+   "The lab keeps flying. SPHEREx, NISAR and Sentinel-6B all reach orbit in 2025. Europa Clipper swings past Earth on 3 December 2026, and four days later Mars Odyssey is shut down after 25 years in orbit. The dashed lines ahead are the next decade: NEO Surveyor, the SkyFall Mars helicopters, and VERITAS to Venus. The dial is not finished."
+  ],
+  "ids": [
+   "H11",
+   "B55",
+   "I16",
+   "C12",
+   "D35",
+   "B57",
+   "B58",
+   "B59"
+  ]
+ }
+]

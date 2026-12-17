@@ -1,0 +1,354 @@
+{
+ "directors": [
+  {
+   "name": "Theodore von Kármán",
+   "start": "1938",
+   "end": "1944",
+   "title": "Director",
+   "note": "Caltech aerodynamicist who secured U.S. Army support for the GALCIT rocket project in 1939 and led the lab's early rocketry work.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Frank Malina",
+   "start": "1944",
+   "end": "1946",
+   "title": "Director",
+   "note": "One of the 1936 'Suicide Squad' test crew; led the lab after the Army contract era began and through its shift to guided-missile work.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Louis Dunn",
+   "start": "1946",
+   "end": "1947",
+   "title": "Acting Director",
+   "note": "Served as acting director between Malina and his permanent appointment.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Louis Dunn",
+   "start": "1947",
+   "end": "1954-08-31",
+   "title": "Director",
+   "note": "Permanent director of the lab during the Army-contract years, ending shortly before William Pickering took over.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "William Hayward Pickering",
+   "start": "1954-09-01",
+   "end": "1976-03-31",
+   "title": "Director",
+   "note": "Longest-serving early director; led the 1954 proposal with von Braun's team, the 1958 Explorer 1 launch, and the transfer to NASA.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Bruce C. Murray",
+   "start": "1976-04-01",
+   "end": "1982-06-30",
+   "title": "Director",
+   "note": "Planetary scientist who directed JPL through the Viking-era and late-1970s planetary program.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Charles Terhune Jr.",
+   "start": "1982-07-01",
+   "end": "1982-10",
+   "title": "Acting Director",
+   "note": "Acting director for a few months between Murray and Lew Allen.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Lew Allen Jr.",
+   "start": "1982-10",
+   "end": "1990-12-31",
+   "title": "Director",
+   "note": "Former U.S. Air Force Chief of Staff (1978-1982) who directed JPL through the late 1980s.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Edward C. Stone",
+   "start": "1991-01-01",
+   "end": "2001-04-30",
+   "title": "Director",
+   "note": "Voyager project scientist who led JPL through the 'faster, better, cheaper' downsizing era and a management culture change.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Charles Elachi",
+   "start": "2001-05-01",
+   "end": "2016-06-30",
+   "title": "Director",
+   "note": "Eighth director, who 'felt no need to change JPL's culture' after Stone and oversaw Cassini, Mars Science Laboratory and the Mars 2020 era.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Michael M. Watkins",
+   "start": "2016-07-01",
+   "end": "2021-08-20",
+   "title": "Director",
+   "note": "Ninth director, who previously held the role at JPL and later became a Caltech aerospace professor; his tenure ended with the 2021 leadership transition.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Larry D. James",
+   "start": "2021-08-21",
+   "end": "2022-05-15",
+   "title": "Interim Director",
+   "note": "Former U.S. Air Force lieutenant general who served as JPL deputy director and acted as interim director. JPL's director table gives May 15, 2022 as the end date; James's own Wikipedia article gives May 16, 2022.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Laurie Leshin",
+   "start": "2022-05-16",
+   "end": "2025-05-31",
+   "title": "Director",
+   "note": "Tenth director and the first woman to hold the post; a geochemist who also served as Caltech vice president.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "name": "Dave Gallagher",
+   "start": "2025-06-01",
+   "end": null,
+   "title": "Director",
+   "note": "Eleventh and current director per the JPL director table; no biographical page was opened for him this session.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  }
+ ],
+ "milestones": [
+  {
+   "date": "1936-10-31",
+   "title": "Arroyo Seco rocket test",
+   "text": "Caltech GALCIT researchers, including Frank Malina and Jack Parsons, test-fire a small rocket motor in the Arroyo Seco, the lab's traced beginning.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1939",
+   "title": "GALCIT rocket project wins Army support",
+   "text": "Theodore von Kármán secures U.S. Army financial support for the 'GALCIT Rocket Project'.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1941",
+   "title": "First jet-assisted takeoff demonstration",
+   "text": "Malina, Parsons, Forman, Summerfield and pilot Homer Bushey demonstrate JATO rockets to the Army.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1942-03-19",
+   "title": "Aerojet Engineering Corporation founded",
+   "text": "Von Kármán, Malina, Parsons and Forman establish Aerojet Engineering Corporation to manufacture JATO rockets. Aerojet's own article gives its founding year as 1942.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1943-11",
+   "title": "Project takes the name Jet Propulsion Laboratory",
+   "text": "The project is renamed Jet Propulsion Laboratory in November 1943, and a Qian Xuesen-era document is among the first to use that name.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1944-07-01",
+   "title": "Guided-missile work for Army begins",
+   "text": "After a February 1944 contract with Army Ordnance, JPL begins developing guided missiles for Army contractors. The lab later builds the Corporal and Sergeant missiles.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1954",
+   "title": "Satellite proposal loses to Vanguard",
+   "text": "Under Pickering, JPL and von Braun's Army team propose an IGY satellite; the proposal loses to Project Vanguard, and the team pursues Jupiter-C re-entry flights instead.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1958-02-01",
+   "title": "Explorer 1 launches first U.S. satellite",
+   "text": "Explorer 1 launches on a Juno I from Cape Canaveral, the first U.S. satellite, built by JPL and launched in the International Geophysical Year.",
+   "source": "https://en.wikipedia.org/wiki/Explorer_1"
+  },
+  {
+   "date": "1958-10-01",
+   "title": "Deep Space Network established",
+   "text": "The NASA Deep Space Network is established, operated by JPL, with stations in California, Spain and Australia.",
+   "source": "https://en.wikipedia.org/wiki/NASA_Deep_Space_Network"
+  },
+  {
+   "date": "1958-12",
+   "title": "JPL transferred to newly formed NASA",
+   "text": "JPL becomes part of the newly formed NASA and becomes the agency's primary planetary spacecraft center.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1961",
+   "title": "First female engineer hired for missions",
+   "text": "JPL hires Dana Ulery as the first female engineer working alongside male engineers on Ranger and Mariner tracking teams.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1962-08-27",
+   "title": "Mariner 2 launches toward Venus",
+   "text": "Mariner 2 launches and passes Venus on December 14, 1962, becoming the first robotic probe to report successfully from a planetary encounter.",
+   "source": "https://en.wikipedia.org/wiki/Mariner_2"
+  },
+  {
+   "date": "1964-11-28",
+   "title": "Mariner 4 launches toward Mars",
+   "text": "Mariner 4 launches on November 28, 1964, and on July 15, 1965 performs the first successful Mars flyby, returning the first close-up pictures of the Martian surface.",
+   "source": "https://en.wikipedia.org/wiki/Mariner_4"
+  },
+  {
+   "date": "1971-11-14",
+   "title": "Mariner 9 becomes first Mars orbiter",
+   "text": "Mariner 9 reaches Mars on November 14, 1971, becoming the first spacecraft to orbit another planet.",
+   "source": "https://en.wikipedia.org/wiki/Mariner_9"
+  },
+  {
+   "date": "1975-08-20",
+   "title": "Viking 1 launches to Mars",
+   "text": "Viking 1 launches on August 20, 1975; its lander touches down on July 20, 1976, the first successful Mars lander.",
+   "source": "https://en.wikipedia.org/wiki/Viking_1"
+  },
+  {
+   "date": "1977-08-20",
+   "title": "Voyager 2 launches",
+   "text": "Voyager 2 launches on August 20, 1977; it is the only spacecraft to have visited Uranus and Neptune.",
+   "source": "https://en.wikipedia.org/wiki/Voyager_2"
+  },
+  {
+   "date": "1977-09-05",
+   "title": "Voyager 1 launches",
+   "text": "Voyager 1 launches on September 5, 1977, 16 days after its twin, and carries the Golden Record toward interstellar space.",
+   "source": "https://en.wikipedia.org/wiki/Voyager_1"
+  },
+  {
+   "date": "1989-10-18",
+   "title": "Galileo deployed from Space Shuttle",
+   "text": "Galileo is delivered into Earth orbit by the Space Shuttle during STS-34, on its way to Jupiter.",
+   "source": "https://en.wikipedia.org/wiki/Galileo_%28spacecraft%29"
+  },
+  {
+   "date": "1991-01-01",
+   "title": "Edward Stone becomes JPL director",
+   "text": "Stone leads JPL through the 'faster, better, cheaper' era, with planned downsizing and a management culture change.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "1997-07-04",
+   "title": "Mars Pathfinder lands with Sojourner",
+   "text": "Pathfinder lands on Mars on July 4, 1997; the Sojourner rover becomes the first rover to operate on Mars.",
+   "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder"
+  },
+  {
+   "date": "1997-10-15",
+   "title": "Cassini launches toward Saturn",
+   "text": "Cassini-Huygens launches on October 15, 1997 and enters Saturn orbit on July 1, 2004.",
+   "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens"
+  },
+  {
+   "date": "1998",
+   "title": "Near-Earth Object Program Office opens",
+   "text": "JPL opens the NASA Near-Earth Object Program Office in 1998, which by 2013 had found 95% of asteroids a kilometer or more across that cross Earth's orbit.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "2004-07-01",
+   "title": "Cassini enters orbit around Saturn",
+   "text": "Cassini enters Saturn orbit on July 1, 2004, the first spacecraft to do so.",
+   "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens"
+  },
+  {
+   "date": "2012-08-06",
+   "title": "Curiosity lands in Gale Crater",
+   "text": "The Mars Science Laboratory lands Curiosity at Bradbury Landing in Gale Crater on August 6, 2012, after launching November 26, 2011.",
+   "source": "https://en.wikipedia.org/wiki/Mars_Science_Laboratory"
+  },
+  {
+   "date": "2012-08-25",
+   "title": "Voyager 1 crosses the heliopause",
+   "text": "Voyager 1 enters interstellar space on August 25, 2012, becoming the first spacecraft to do so.",
+   "source": "https://en.wikipedia.org/wiki/Voyager_1"
+  },
+  {
+   "date": "2018-11-05",
+   "title": "Voyager 2 enters the interstellar medium",
+   "text": "Voyager 2 enters the interstellar medium on November 5, 2018, providing the first direct measurements of interstellar plasma density and temperature.",
+   "source": "https://en.wikipedia.org/wiki/Voyager_2"
+  },
+  {
+   "date": "2021-02-18",
+   "title": "Perseverance lands in Jezero Crater",
+   "text": "Perseverance is deployed on Mars on February 18, 2021, after launching July 30, 2020.",
+   "source": "https://en.wikipedia.org/wiki/Perseverance_%28rover%29"
+  },
+  {
+   "date": "2021-04-19",
+   "title": "Ingenuity completes first powered flight on Mars",
+   "text": "Ingenuity makes the first powered, controlled flight on another planet on April 19, 2021; it flew 72 times before being grounded in 2024.",
+   "source": "https://en.wikipedia.org/wiki/Ingenuity_%28helicopter%29"
+  },
+  {
+   "date": "2021-08-21",
+   "title": "Larry James becomes interim director",
+   "text": "After Watkins departs, Larry James serves as JPL's interim director until May 2022.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "2024-02",
+   "title": "First of two 2024 layoff rounds",
+   "text": "JPL lays off approximately 1,000 employees and contractors across February and November 2024, tied to budget shifts and Mars Sample Return changes.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "date": "2025-01-07",
+   "title": "Eaton Fire forces JPL evacuation",
+   "text": "The Eaton Fire starts January 7, 2025, and JPL closes and evacuates; the DSN operations are relocated offsite. The lab sustained no fire damage but had employees who lost homes.",
+   "source": "https://en.wikipedia.org/wiki/Eaton_Fire"
+  },
+  {
+   "date": "2026-05",
+   "title": "NASA opens JPL management contract to bidding",
+   "text": "In May 2026, NASA announces the Caltech contract to operate JPL, which runs through September 2028, will be opened to competitive bidding.",
+   "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  }
+ ],
+ "facts": {
+  "founded": "1936-10-31",
+  "location": "4800 Oak Grove Drive, La Cañada Flintridge, California (official mailing address uses a Pasadena ZIP, 91109)",
+  "managed_by": "Managed for NASA by the California Institute of Technology (Caltech)",
+  "employees": {
+   "number": 5000,
+   "as_of": null,
+   "note": "Wikipedia body text says 'approximately 5,000 regular employees' after the 2024-2026 reductions and does not date it. The infobox says ~4,500, which conflicts."
+  },
+  "annual_budget": {
+   "value": "approximately $2.4 billion",
+   "as_of_year": 2022,
+   "note": "Wikipedia states the FY2022 budget was approximately $2.4 billion. No current-year budget was found in an opened page."
+  },
+  "campus_acres": 168,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory",
+   "https://en.wikipedia.org/wiki/Explorer_1",
+   "https://en.wikipedia.org/wiki/NASA_Deep_Space_Network",
+   "https://en.wikipedia.org/wiki/Eaton_Fire"
+  ]
+ },
+ "notes": {
+  "blocked_sources": [
+   "https://www.jpl.nasa.gov/who-we-are/history/ (403 CloudFront block)",
+   "https://www.jpl.nasa.gov/who-we-are/executive-council/ (403 CloudFront block)",
+   "https://www.space.com, https://www.theregister.com, https://pasadenanow.com, https://www.planetary.org, https://eos.org, https://tech.caltech.edu (proxy 403)"
+  ],
+  "unverified": [
+   {
+    "claim": "About 550 JPL employees laid off in October 2025 (about 11% of workforce); reorganization announced Oct 13-14, 2025",
+    "basis": "WebSearch result snippets only; no source page could be opened, so it is excluded from milestones"
+   },
+   {
+    "claim": "FY2026 appropriations (H.R. 6938 per search snippets) provided $110M for 'Mars Future Missions' and did not fund Mars Sample Return; enacted date not confirmed",
+    "basis": "WebSearch result snippets only; excluded from milestones"
+   },
+   {
+    "claim": "Staff of about 4,500 after the October 2025 layoffs, and about 6,500 in early 2024",
+    "basis": "WebSearch snippet only"
+   }
+  ],
+  "director_date_conflicts": "Larry D. James end date: JPL director table says 2022-05-15, James's Wikipedia article says 2022-05-16. Director table entries for Charles Terhune Jr. and Lew Allen start in 'October 1982' with no day given."
+ }
+}
