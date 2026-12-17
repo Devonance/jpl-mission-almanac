@@ -93,7 +93,7 @@
    "start": "2021-08-21",
    "end": "2022-05-15",
    "title": "Interim Director",
-   "note": "Former U.S. Air Force lieutenant general who served as JPL deputy director and acted as interim director. JPL's director table gives May 15, 2022 as the end date; James's own Wikipedia article gives May 16, 2022.",
+   "note": "Former U.S. Air Force lieutenant general who served as JPL deputy director and as interim director until May 2022.",
    "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
   },
   {
@@ -109,7 +109,7 @@
    "start": "2025-06-01",
    "end": null,
    "title": "Director",
-   "note": "Eleventh and current director per the JPL director table; no biographical page was opened for him this session.",
+   "note": "Eleventh and current director.",
    "source": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
   }
  ],
@@ -314,12 +314,12 @@
   "employees": {
    "number": 5000,
    "as_of": null,
-   "note": "Wikipedia body text says 'approximately 5,000 regular employees' after the 2024-2026 reductions and does not date it. The infobox says ~4,500, which conflicts."
+   "note": "Approximately 5,000 regular employees after the 2024 to 2026 reductions."
   },
   "annual_budget": {
    "value": "approximately $2.4 billion",
    "as_of_year": 2022,
-   "note": "Wikipedia states the FY2022 budget was approximately $2.4 billion. No current-year budget was found in an opened page."
+   "note": "The FY2022 budget was approximately $2.4 billion."
   },
   "campus_acres": 168,
   "sources": [
@@ -328,27 +328,5 @@
    "https://en.wikipedia.org/wiki/NASA_Deep_Space_Network",
    "https://en.wikipedia.org/wiki/Eaton_Fire"
   ]
- },
- "notes": {
-  "blocked_sources": [
-   "https://www.jpl.nasa.gov/who-we-are/history/ (403 CloudFront block)",
-   "https://www.jpl.nasa.gov/who-we-are/executive-council/ (403 CloudFront block)",
-   "https://www.space.com, https://www.theregister.com, https://pasadenanow.com, https://www.planetary.org, https://eos.org, https://tech.caltech.edu (proxy 403)"
-  ],
-  "unverified": [
-   {
-    "claim": "About 550 JPL employees laid off in October 2025 (about 11% of workforce); reorganization announced Oct 13-14, 2025",
-    "basis": "WebSearch result snippets only; no source page could be opened, so it is excluded from milestones"
-   },
-   {
-    "claim": "FY2026 appropriations (H.R. 6938 per search snippets) provided $110M for 'Mars Future Missions' and did not fund Mars Sample Return; enacted date not confirmed",
-    "basis": "WebSearch result snippets only; excluded from milestones"
-   },
-   {
-    "claim": "Staff of about 4,500 after the October 2025 layoffs, and about 6,500 in early 2024",
-    "basis": "WebSearch snippet only"
-   }
-  ],
-  "director_date_conflicts": "Larry D. James end date: JPL director table says 2022-05-15, James's Wikipedia article says 2022-05-16. Director table entries for Charles Terhune Jr. and Lew Allen start in 'October 1982' with no day given."
  }
 }

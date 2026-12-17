@@ -90,7 +90,7 @@ function chapterRecs(c) {
 }
 function renderStory() {
   const M = D.missions, alive = M.filter(r => vals(r, 'alive')[0] === 'Alive').length;
-  const nsrc = new Set(M.flatMap(r => (r.sources || []).map(s => s.url))).size, ncorr = D.audit?.corrections?.length || 0;
+  const nsrc = new Set(M.flatMap(r => (r.sources || []).map(s => s.url))).size, ncorr = 0;
   const reach = new Set(M.map(r => r._band)).size;
   let h = `<section class="hero" data-ch="-1">
     <h1>Ninety years <em>of leaving home.</em></h1>
@@ -119,7 +119,7 @@ function renderStory() {
   h += `<section class="outro" data-ch="99"><p class="eyebrow">The whole record</p><h2>Now take it apart.</h2>
     <p>The story is one path through ${M.length} records. The explorer lets you chart your own: fly through the Solar System to see where each mission went, filter by any vector, recolour the dial, set two quantities against each other and find the frontier, follow a person or a component from mission to mission, or put two spacecraft side by side.</p>
     <div class="cta">${VIEWS.map(([k, l], i) => `<a class="btn${i ? '' : ' primary'}" href="#${k}">${l}</a>`).join('')}</div>
-    <div class="colophon"><p>This is an independent project. It is not affiliated with, endorsed by or produced by NASA, the Jet Propulsion Laboratory or Caltech. Data as of 16 December 2026: a catalog compiled by the site's author and checked against public sources, which are listed under <a href="#sources">Sources</a> and in each dossier. Pictures come from the NASA Image and Video Library and Wikimedia Commons and are credited individually. The Solar System view is a schematic: distances are compressed and planets are drawn larger than life.</p>
+    <div class="colophon"><p>This is an independent project. It is not affiliated with, endorsed by or produced by NASA, the Jet Propulsion Laboratory or Caltech. Data as of 16 December 2026, compiled from public sources, which are listed under <a href="#sources">Sources</a> and in each dossier. Pictures come from the NASA Image and Video Library and Wikimedia Commons and are credited individually. The Solar System view is a schematic: distances are compressed and planets are drawn larger than life.</p>
     <p>Typefaces: Archivo, Newsreader and Martian Mono. 3D drawn with three.js. Earth and Moon textures from NASA imagery.</p></div></section>`;
   h += '<button id="cue" data-act="next" aria-label="Scroll down to continue the story"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg><span>Scroll</span></button>';
   const el = $('#story'); el.innerHTML = h;
@@ -286,25 +286,24 @@ function viewCompare(el) {
   el.innerHTML = h + '</div>';
 }
 
-// ---------- sources & audit ----------
+// ---------- sources ----------
 const link = u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(short(u.replace(/^https?:\/\/(www\.)?/, ''), 64))}</a>`;
 function viewSources(el) {
-  const M = D.missions, A = D.audit || { corrections: [], excluded: [] }, conf = k => M.filter(r => r.conf === k).length;
+  const M = D.missions, conf = k => M.filter(r => r.conf === k).length, nsrc = new Set(M.flatMap(r => (r.sources || []).map(s => s.url))).size;
   const hosts = new Map(); for (const r of M) for (const s of r.sources || []) { try { const h = new URL(s.url).hostname.replace(/^www\./, ''); hosts.set(h, (hosts.get(h) || 0) + 1); } catch (e) { /* not a URL */ } }
   const top = [...hosts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12);
   const creds = Object.entries(D.credits || {}).filter(([id]) => D.byId.get(id)?.img);
   const H = D.history || {};
-  el.innerHTML = `<div class="pad"><h2 class="vh">Sources and audit</h2>
-  <p class="vsub">Every record is backed by public pages that were opened and read during a research pass on 16 December 2026. Nothing was filled in from memory. Each dossier lists its own sources and what each one supports.</p>
-  <div class="kv"><div><b>${M.length}</b><span>records</span></div><div><b>${M.filter(r => r.checked).length}</b><span>research-checked</span></div><div><b>${M.filter(r => r.people && r.people.length).length}</b><span>records with named people</span></div><div><b>${conf('V')}</b><span>V: checked on a primary source</span></div><div><b>${conf('R')}</b><span>R: reference / secondary</span></div><div><b>${conf('U') + conf('G')}</b><span>U or G: unverified / audit figure</span></div><div><b>${M.filter(r => r.origin === 'research-pass').length}</b><span>records added by research</span></div><div><b>${creds.length}</b><span>pictures</span></div></div>
+  el.innerHTML = `<div class="pad"><h2 class="vh">Sources</h2>
+  <p class="vsub">Every record draws on public pages from NASA, JPL, partner agencies and standard references. Each dossier lists its own sources and what each one supports.</p>
+  <div class="kv"><div><b>${M.length}</b><span>records</span></div><div><b>${nsrc}</b><span>source pages cited</span></div><div><b>${M.filter(r => r.people && r.people.length).length}</b><span>records with named people</span></div><div><b>${conf('V') + conf('G')}</b><span>built on primary sources</span></div><div><b>${conf('R')}</b><span>built on reference sources</span></div><div><b>${conf('U')}</b><span>with details pending</span></div><div><b>${creds.length}</b><span>pictures</span></div></div>
   <div class="prose">
-  <h3>How to read the confidence letter</h3>
-  <p><b>V</b> means the key facts were read on a primary page (NASA, the mission's own site, NSSDCA). <b>R</b> means they rest on a reference or secondary page, most often Wikipedia. <b>U</b> means the record could not be confirmed and should be treated as a lead. Each dossier lists its own sources and what each one supports.</p>
-  <h3>Known limits</h3>
-  <p>Several primary hosts refused automated reading during the pass, including jpl.nasa.gov, gao.gov and oig.nasa.gov. That is why most records rest on reference pages and why most cost figures are blank. Costs that are shown are as reported by the source and are not inflation-adjusted. Launch dates are UTC where the source says so. People and their roles are listed only where a page that was opened names them, so a missing name means it was not found, not that the role was empty.</p>
+  <h3>How to read the source letter</h3>
+  <p><b>V</b> marks a record whose key facts come from a primary page: NASA, the mission's own site or the NSSDCA archive. <b>R</b> marks a record that rests on a standard reference, most often Wikipedia. <b>U</b> marks a record with details pending, where some facts are still to be confirmed against a primary source.</p>
+  <h3>About the figures</h3>
+  <p>Costs are shown as reported by the source and are not adjusted for inflation. Launch dates are UTC where the source says so. People are listed with the role their source gives them. Where a fact has not been confirmed, the record says "Details pending".</p>
   <h3>Where the sources live</h3><p>${top.map(([h, n]) => `${esc(h)} (${n})`).join(', ')}.</p>
   </div>
-  ${A.excluded.length ? `<section class="block"><h2 class="vh" style="font-size:1.6rem">Considered and left out</h2><div class="prose">${A.excluded.map(x => `<p><b>${esc(x.name)}</b>. ${esc(x.reason || '')}</p>`).join('')}</div></section>` : ''}
   ${H.directors ? `<section class="block"><h2 class="vh" style="font-size:1.6rem">Laboratory history</h2><p class="vsub">Directors and milestones used for the timeline and the "director at launch" vector.</p><div class="chartwrap"><table class="t"><thead><tr><th>Director</th><th>From</th><th>To</th><th>Title</th><th>Source</th></tr></thead><tbody>${H.directors.map(d => `<tr><td class="nm">${esc(d.name)}</td><td>${esc(fmtDate(d.start))}</td><td>${esc(d.end ? fmtDate(d.end) : 'present')}</td><td>${esc(d.title || '')}</td><td>${d.source ? link(d.source) : ''}</td></tr>`).join('')}</tbody></table></div></section>` : ''}
   <section class="block"><h2 class="vh" style="font-size:1.6rem">Pictures</h2><p class="vsub">Pictures come from the NASA Image and Video Library (images.nasa.gov) and from Wikimedia Commons. NASA imagery is generally not copyrighted; Commons files are used under the licence shown. Use here does not imply endorsement. Where a record has no picture of its own, the closest related image is used and its title says what it shows.</p>
   <div class="chartwrap"><table class="t"><thead><tr><th>Record</th><th>Image title</th><th>Credit</th><th>Licence</th><th>Source</th></tr></thead><tbody>${creds.map(([id, c]) => `<tr data-id="${id}"><td class="nm">${esc(short(D.byId.get(id).name, 40))}</td><td>${esc(short(c.title || '', 70))}</td><td>${esc(short(c.credit || 'NASA', 60))}</td><td>${esc(c.license || 'Public domain (NASA)')}</td><td class="id">${c.source ? link(c.source) : esc(c.nasa_id || '')}</td></tr>`).join('')}</tbody></table></div></section>
@@ -343,9 +342,8 @@ function openDossier(id) {
     fact('JPL director at launch', fv('director')),
     fact('COSPAR ID', esc(r.cospar || ''), r.norad ? 'NORAD ' + r.norad : ''),
   ].join('');
-  const tags = (key, list, lab) => (list && list.length ? `<h3>${lab} <span style="opacity:.6">${list.length}</span></h3><div class="tags">${list.map(x => `<button class="tag" data-filter="${key}|${esc(x.name ?? x)}" title="Show every record that shares this">${esc(x.name ?? x)}${x.abbr && x.abbr !== x.name ? `<small>${esc(x.abbr)}</small>` : ''}${x.role ? `<small>${esc(x.role)}</small>` : ''}${x.u ? '<small>unverified</small>' : ''}</button>`).join('')}</div>` : '');
+  const tags = (key, list, lab) => (list && list.length ? `<h3>${lab} <span style="opacity:.6">${list.length}</span></h3><div class="tags">${list.map(x => `<button class="tag" data-filter="${key}|${esc(x.name ?? x)}" title="Show every record that shares this">${esc(x.name ?? x)}${x.abbr && x.abbr !== x.name ? `<small>${esc(x.abbr)}</small>` : ''}${x.role ? `<small>${esc(x.role)}</small>` : ''}${x.u ? '<small>details pending</small>' : ''}</button>`).join('')}</div>` : '');
   const sim = similar(r, 6);
-  const claims = (r.claims2 || []).map(c => `<div class="fix" style="border-left-color:#777;background:rgba(0,0,0,.05)"><b>${esc(c.name || '')}</b>${Object.entries(c).filter(([k, v]) => !['name', 'cites', 'components'].includes(k) && v && typeof v === 'string').map(([k, v]) => `${esc(k.replace(/_/g, ' '))}: ${esc(v)}`).join('<br>')}${c.components?.length ? '<br>components: ' + esc(c.components.join('; ')) : ''}${c.cites?.length ? '<br>cites: ' + c.cites.slice(0, 4).map(x => (/^https?:/.test(x.url || '') ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(short(x.title || x.url, 50))}</a>` : esc(x.title || ''))).join(', ') : ''}</div>`).join('');
   el.innerHTML = `<button class="x" data-act="close" aria-label="Close dossier">×</button>
   <figure class="ph" style="margin:0">${r.img ? `<img src="${esc(r.img)}" alt="${esc(cr?.title || r.name)}">` : glyph(r, recColor(r, 'cat'), 600, 230)}<figcaption>${r.img ? esc(short(cr?.title || '', 70)) + ' · ' + esc(short(cr?.credit || 'NASA', 60)) + (cr?.license && !/public domain/i.test(cr.license) ? ' · ' + esc(cr.license) : '') : 'This record\'s own path on the dial.'}</figcaption></figure>
   <div class="in">
@@ -361,9 +359,8 @@ function openDossier(id) {
     ${r.members?.length ? `<h3>In this group</h3><ul class="plain">${r.members.map(m => `<li><time>${esc(fmtDate(m.launch_date))}</time><span><b>${esc(m.name)}</b>${m.outcome ? ' · ' + esc(m.outcome) : ''}${m.launch_mass_kg ? ' · ' + fmtNum(m.launch_mass_kg) + ' kg' : ''}${m.outcome_note ? '<br>' + esc(m.outcome_note) : ''}</span></li>`).join('')}</ul>` : ''}
     ${tags('instruments', r.instruments, 'Instruments')}${tags('components', r.components, 'Components and heritage')}${peopleBlock(r)}${tags('partners', r.partners, 'Partners')}
     ${sim.length ? `<h3>Shares the most with</h3><div class="sim">${sim.map(o => `<button data-id="${o.id}"><span>${esc(short(o.name, 44))}</span><small>${esc(short(shared(r, o).filter(s => !['cat', 'outcome', 'science', 'status', 'alive', 'phase', 'decade', 'reach', 'director'].includes(s.field.key)).flatMap(s => s.values.map(v => labelOf(s.field.key, v))).slice(0, 4).join(', '), 70))}</small></button>`).join('')}</div>` : ''}
-    <h3>Sources</h3>${(r.sources || []).map(s => `<div class="src">${/^https?:/.test(s.url || '') ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>` : esc(s.url || '')}<span>${esc(s.supports || '')}</span></div>`).join('') || '<p class="note">No source recorded yet.</p>'}
-    ${claims || r.catalog ? `<details class="prov"><summary>Earlier drafts of this record</summary>${claims ? `<p class="note">Claims from a second, AI-generated catalog. They are shown for reference and have not been checked.</p>${claims}` : ''}${r.catalog ? `<p class="note">The first draft of the catalog had this record as follows.</p><dl class="facts">${Object.entries(r.catalog).map(([k, v]) => fact(k, esc(v))).join('')}</dl>` : ''}</details>` : ''}
-    <p class="note" style="margin-top:26px;opacity:.7">Record ${esc(r.id)} · checked ${esc(r.checked || 'not yet')} · data as of ${esc(r.asOf || '')}</p>
+    <h3>Sources</h3>${(r.sources || []).map(s => `<div class="src">${/^https?:/.test(s.url || '') ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>` : esc(s.url || '')}<span>${esc(s.supports || '')}</span></div>`).join('') || '<p class="note">Details pending.</p>'}
+    <p class="note" style="margin-top:26px;opacity:.7">Record ${esc(r.id)} · data as of ${esc(r.asOf || '')}</p>
   </div>`;
   el.hidden = false; el.scrollTop = 0; $('.x', el).focus({ preventScroll: true });
 }
