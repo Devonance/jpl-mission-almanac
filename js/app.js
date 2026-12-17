@@ -442,6 +442,7 @@ function wire() {
   });
   // tooltip
   const tip = $('#tip');
+  addEventListener('touchstart', () => { tip.hidden = true; }, { passive: true }); addEventListener('scroll', () => { tip.hidden = true; }, { passive: true, capture: true });
   const showTip = (html, x, y) => { tip.innerHTML = html; tip.hidden = false; const w = tip.offsetWidth, h = tip.offsetHeight; tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, x + 14)) + 'px'; tip.style.top = Math.max(8, Math.min(innerHeight - h - 8, y + 16)) + 'px'; };
   document.addEventListener('mousemove', e => {
     const t = e.target.closest && e.target.closest('[data-tip]');

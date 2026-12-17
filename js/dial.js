@@ -299,8 +299,9 @@ export class Dial {
   setInteractive(v) { this.interactive = v; this.canvas.style.pointerEvents = v ? 'auto' : 'none'; this.canvas.style.cursor = v ? 'grab' : ''; if (!v) this._hover(null); }
   setOffset(x, y = 0) { this.offGoal = { x, y }; this.invalidate(); }
   home(k = 2.55) {
-    if (this.mode === 'solar') { this.solar.follow = null; Object.assign(this.goal, { az: 0.5, pol: 0.9, dist: 38, tx: 0, ty: 0, tz: 0 }); }
-    else { Object.assign(this.goal, { az: 0, pol: 0.86, dist: this.R * k, tx: 0, ty: 0, tz: 0 }); this.wedgeOp = 0; }
+    const asp = innerWidth / Math.max(1, innerHeight), f = asp < 1 ? Math.min(1.9, 0.25 + 0.75 / asp) : 1; // pull back on tall, narrow screens so the whole picture fits
+    if (this.mode === 'solar') { this.solar.follow = null; Object.assign(this.goal, { az: 0.5, pol: 0.9, dist: 38 * f, tx: 0, ty: 0, tz: 0 }); }
+    else { Object.assign(this.goal, { az: 0, pol: 0.86, dist: this.R * k * f, tx: 0, ty: 0, tz: 0 }); this.wedgeOp = 0; }
     this.invalidate();
   }
   /** Fly the dial camera in close to Earth. */
@@ -309,7 +310,7 @@ export class Dial {
   // ---------- pointer: drag to turn and tilt, right-drag / shift-drag / two fingers to pan, wheel or pinch to zoom ----------
   _events() {
     const c = this.canvas, ptrs = new Map(); let moved = 0, pinch = 0, panning = false;
-    const lim = () => (this.mode === 'solar' ? { d0: 1.1, d1: 90, pan: 26 } : { d0: 1.6, d1: this.R * 4, pan: this.R * 1.2 });
+    const lim = () => (this.mode === 'solar' ? { d0: 1.1, d1: 90, pan: 26 } : { d0: 1.6, d1: this.R * 6.5, pan: this.R * 1.2 });
     const pan = (dx, dy) => {
       const g = this.goal, k = g.dist * 0.0011, ca = Math.cos(g.az), sa = Math.sin(g.az), L = lim().pan;
       g.tx = Math.max(-L, Math.min(L, g.tx - (dx * ca + dy * sa) * k)); g.tz = Math.max(-L, Math.min(L, g.tz - (-dx * sa + dy * ca) * k));

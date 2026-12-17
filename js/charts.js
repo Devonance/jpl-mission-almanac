@@ -32,7 +32,7 @@ export function renderTimeline(el, ctx) {
   const groups = new Map();
   for (const r of recs) { const g = vals(r, gk)[0] ?? 'Not recorded'; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(r); }
   const order = D.domain(gk).filter(g => groups.has(g)); if (groups.has('Not recorded')) order.push('Not recorded');
-  const LW = 236, RH = 15, GH = 30, T0 = 1936, T1 = 2035, W = Math.max(980, el.clientWidth - 44), PW = W - LW - 16;
+  const SM = el.clientWidth < 700, LW = SM ? 6 : 236, RH = SM ? 22 : 15, GH = 30, T0 = 1936, T1 = 2035, W = SM ? Math.max(300, el.clientWidth - 28) : Math.max(980, el.clientWidth - 44), PW = W - LW - 16;
   const x = t => LW + ((t - T0) / (T1 - T0)) * PW;
   let y = 46, rows = '', H = 0;
   for (const g of order) {
@@ -49,26 +49,26 @@ export function renderTimeline(el, ctx) {
       else bar = `<rect x="${x0.toFixed(1)}" y="${yy - 3}" width="${Math.max(2.5, x1 - x0).toFixed(1)}" height="6" rx="1" fill="${c}" opacity=".9"/>` + (alive ? `<path d="M${x1} ${yy - 5}l6 5l-6 5z" fill="${c}"/>` : '') + (r.outcome === 'Failure' ? `<path d="M${x1 + 3} ${yy - 4}l8 8m0 -8l-8 8" stroke="#ff5a4d" stroke-width="1.6"/>` : '');
       const pi = peopleOf(r, 'pi').slice(0, 2).map(p => p.name).join(', ');
       const tip = `${r.name}|${fmtDate(r.launch)} to ${d && (d.ghost || d.future) ? (d.future ? 'not yet flown' : 'never flown') : alive ? 'today, still working' : (r.end ? fmtDate(r.end) : 'end not recorded')}\n${[labelOf('cat', r.cat), r.type, r.status].filter(Boolean).join(' · ')}${pi ? '\nPI ' + pi : ''}\nClick to open the mission`;
-      rows += `<g class="trow" data-id="${r.id}" data-tip="${esc(tip)}" style="cursor:pointer"><rect class="bg" x="0" y="${y}" width="${W}" height="${RH}" fill="transparent"/><text x="${LW - 10}" y="${yy + 3.5}" text-anchor="end" style="fill:#cfcabb;font-family:var(--body);font-size:11px">${esc(r.name.length > 36 ? r.name.slice(0, 35) + '…' : r.name)}</text>${bar}</g>`;
+      rows += `<g class="trow" data-id="${r.id}" data-tip="${esc(tip)}" style="cursor:pointer"><rect class="bg" x="0" y="${y}" width="${W}" height="${RH}" fill="transparent"/>${SM ? (() => { const left = x1 > W * 0.56, room = left ? x0 - 8 : W - x1 - 16, n = Math.max(6, Math.floor(room / 6.1)); return `<text x="${left ? x0 - 6 : x1 + 13}" y="${yy + 4}" text-anchor="${left ? 'end' : 'start'}" style="fill:#cfcabb;font-family:var(--body);font-size:11.5px">${esc(r.name.length > n ? r.name.slice(0, n - 1) + '…' : r.name)}</text>`; })() : `<text x="${LW - 10}" y="${yy + 3.5}" text-anchor="end" style="fill:#cfcabb;font-family:var(--body);font-size:11px">${esc(r.name.length > 36 ? r.name.slice(0, 35) + '…' : r.name)}</text>`}${bar}</g>`;
       y += RH;
     }
     y += 8;
   }
   H = y + 10;
   let axis = '';
-  for (let t = 1940; t <= 2030; t += 10) axis += `<line x1="${x(t)}" x2="${x(t)}" y1="40" y2="${H}" class="ax"/><text x="${x(t)}" y="36" text-anchor="middle" class="axl">${t}</text>`;
-  axis += `<line x1="${x(NOW)}" x2="${x(NOW)}" y1="24" y2="${H}" stroke="#ffc857" stroke-opacity=".7"/><text x="${x(NOW) + 4}" y="20" style="fill:#ffc857">Dec 2026</text>`;
+  for (let t = 1940; t <= 2030; t += SM ? 20 : 10) axis += `<line x1="${x(t)}" x2="${x(t)}" y1="40" y2="${H}" class="ax"/><text x="${x(t)}" y="36" text-anchor="middle" class="axl">${t}</text>`;
+  axis += `<line x1="${x(NOW)}" x2="${x(NOW)}" y1="24" y2="${H}" stroke="#ffc857" stroke-opacity=".7"/><text x="${x(NOW) + (SM ? -3 : 4)}" y="20" text-anchor="${SM ? 'end' : 'start'}" style="fill:#ffc857">${SM ? 'today' : 'Dec 2026'}</text>`;
   let eras = '', lastEra = -99, lastLow = false;
   for (const d of (D.history?.directors || [])) {
     if (/acting/i.test(d.title || '') && !/interim/i.test(d.title || '')) continue;
     const a = dateNum(d.start), b = d.end ? dateNum(d.end) : NOW; if (a == null) continue;
     const ex = x(Math.max(T0, a)), low = ex - lastEra < 46 && !lastLow; lastEra = ex; lastLow = low;
     const n = recs.filter(r => r._t0 >= a && r._t0 < b).length;
-    eras += `<g class="era" data-tip="${esc(`${d.name}|${d.title || 'Director'} of JPL, ${fmtDate(d.start)} to ${d.end ? fmtDate(d.end) : 'today'}\n${n} record${n === 1 ? '' : 's'} on this chart began on their watch`)}"><rect class="band" x="${ex}" y="24" width="${Math.max(1, x(Math.min(T1, b)) - ex)}" height="${H - 24}" fill="transparent"/><rect x="${ex}" y="0" width="${Math.max(8, x(Math.min(T1, b)) - ex)}" height="24" fill="transparent"/><line x1="${ex}" x2="${ex}" y1="${low ? 12 : 2}" y2="${low ? 22 : 12}" stroke="rgba(233,228,212,.4)"/><text x="${ex + 3}" y="${low ? 21 : 10}" style="font-size:8px">${esc(d.name.replace(/,? Jr\.?$/, '').split(' ').pop())}</text></g>`;
+    eras += `<g class="era" data-tip="${esc(`${d.name}|${d.title || 'Director'} of JPL, ${fmtDate(d.start)} to ${d.end ? fmtDate(d.end) : 'today'}\n${n} record${n === 1 ? '' : 's'} on this chart began on their watch`)}"><rect class="band" x="${ex}" y="24" width="${Math.max(1, x(Math.min(T1, b)) - ex)}" height="${H - 24}" fill="transparent"/><rect x="${ex}" y="0" width="${Math.max(8, x(Math.min(T1, b)) - ex)}" height="24" fill="transparent"/><line x1="${ex}" x2="${ex}" y1="${low ? 12 : 2}" y2="${low ? 22 : 12}" stroke="rgba(233,228,212,.4)"/>${SM ? '' : `<text x="${ex + 3}" y="${low ? 21 : 10}" style="font-size:8px">${esc(d.name.replace(/,? Jr\.?$/, '').split(' ').pop())}</text>`}</g>`;
   }
   let marks = '';
   for (const m of (D.history?.milestones || [])) { const t = dateNum(m.date); if (t == null || t < T0) continue; marks += `<path class="ms" data-tip="${esc(`${m.title}|${fmtDate(m.date)}\n${m.text || ''}`)}" d="M${x(t)} 37l4 5l-4 5l-4 -5z" fill="#ffc857" stroke="#07080e"/>`; }
-  el.innerHTML = `<div class="pad"><h2 class="vh">Timeline</h2><p class="vsub">One bar per record, from launch or start to its end. An arrowhead means still alive in December 2026, a red cross a failure, a dashed outline planned or cancelled work. The names along the top are JPL directors and the gold diamonds are milestones in the lab's history. Point at any bar, name or diamond to see what it is, and click a bar to open that mission.</p>
+  el.innerHTML = `<div class="pad"><h2 class="vh">Timeline</h2><p class="vsub">One bar per record, from launch or start to its end. An arrowhead means still alive in December 2026, a red cross a failure, a dashed outline planned or cancelled work. ${SM ? 'Gold diamonds' : 'The names along the top are JPL directors and the gold diamonds'} are milestones in the lab's history. ${SM ? 'The ticks along the top mark each change of JPL director. Tap a bar to open that mission.' : 'Point at any bar, name or diamond to see what it is, and click a bar to open that mission.'}</p>
   <div class="controls"><label class="ctl">Group rows by <select data-set="tl.group">${catFields().filter(f => f.type === 'enum').map(f => opt(f.key, f.label, gk)).join('')}</select></label></div>
   <div class="chartwrap"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${axis}${eras}${rows}${marks}</svg></div></div>`;
 }
@@ -181,7 +181,7 @@ export function renderThreads(el, ctx) {
   }
   const total = rows.length; rows = rows.slice(0, 400);
   const T0 = 1936, T1 = 2035, x = t => ((t - T0) / (T1 - T0)) * 1000;
-  let axis = ''; for (let t = 1940; t <= 2030; t += 10) axis += `<line x1="${x(t)}" x2="${x(t)}" y1="0" y2="22" class="ax"/>`;
+  let axis = ''; for (let t = 1940; t <= 2030; t += el.clientWidth < 700 ? 30 : 10) axis += `<line x1="${x(t)}" x2="${x(t)}" y1="0" y2="22" class="ax"/>`;
   const draw = t => {
     const dated = t.recs.filter(r => r._t0 != null);
     const span = t.span ? `<rect x="${x(Math.max(T0, t.span[0]))}" y="7" width="${Math.max(2, x(t.span[1]) - x(Math.max(T0, t.span[0])))}" height="8" fill="rgba(255,200,87,.22)" stroke="rgba(255,200,87,.55)"/>` : '';

@@ -365,3 +365,62 @@ body.cue-off #cue, body:not([data-mode="story"]) #cue { opacity: 0; pointer-even
 #dossier details.prov summary { cursor: pointer; font: 500 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
 @media (max-width: 860px) { .bodypanel { top: auto; bottom: 150px; max-height: 30vh; } body[data-view="solar"] .legend { display: none; } }
 body:not([data-view="dial"]):not([data-view="solar"]):not([data-mode="story"]) #sky { visibility: hidden; }
+
+/* The 3D canvas sits behind the explorer, so the explorer must let touches and clicks through to it. */
+body[data-view="dial"] #explore, body[data-view="solar"] #explore { pointer-events: none; }
+body[data-view="dial"] #rail, body[data-view="solar"] #rail { pointer-events: auto; }
+#sky { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+
+/* ---------- phones and narrow windows: bottom tab bar, thumb-sized targets, compact 3D overlays ---------- */
+@media (max-width: 860px) {
+  :root { --top: 44px; --nav: calc(54px + env(safe-area-inset-bottom, 0px)); }
+  html { -webkit-text-size-adjust: 100%; }
+  #top { padding: 0 14px; }
+  #nav { position: fixed; left: 0; right: 0; bottom: 0; height: var(--nav); margin: 0; padding: 0 4px env(safe-area-inset-bottom, 0px); gap: 0; z-index: 40; align-items: stretch; background: rgba(9, 10, 17, .97); border-top: 1px solid var(--line-2); -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 34px), transparent 100%); mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 34px), transparent 100%); }
+  #nav a { display: flex; align-items: center; padding: 0 13px; font-size: 11px; border-radius: 0; border-top: 2px solid transparent; }
+  #nav a[aria-current="true"] { background: rgba(255, 200, 87, .12); color: var(--gold); border-top-color: var(--gold); }
+  #nav a:last-child { margin-right: 30px; }
+  #nav .sep { display: none; }
+  #explore { inset: var(--top) 0 var(--nav) 0; }
+  #rail { inset: var(--top) 12% var(--nav) 0; padding-bottom: 30px; }
+  #rail button, #rail .li, #rail summary { min-height: 34px; }
+  #dossier { width: 100vw; z-index: 60; }
+  #bar { padding: 7px 12px; gap: 6px 10px; min-height: 42px; }
+  #bar .count { font-size: 1.15rem; }
+  .btn { padding: 12px 16px; }
+  .btn.small { padding: 9px 12px; font-size: 10px; }
+  select, input[type="search"], input[type="number"], input[type="text"] { font-size: 16px; }
+  .pad { padding-left: 14px; padding-right: 14px; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .mcard h3 { font-size: 13.5px; }
+  .mcard .th .yr2 { font-size: 1.2rem; }
+  .chartwrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .thread { grid-template-columns: 118px minmax(0, 1fr) 26px; padding: 7px 0; }
+  .hero { padding-bottom: calc(var(--nav) + 90px); }
+  #cue { bottom: calc(var(--nav) + 14px); width: 50px; height: 50px; }
+  #yearhud { top: auto; bottom: calc(var(--nav) + 76px); right: 3vw; font-size: 4.6rem; }
+  #tip { max-width: min(300px, 86vw); }
+
+  /* 3D views: one strip of chips you can swipe, then the buttons, all above the tab bar */
+  .dialhud { left: 0; right: 0; bottom: 0; max-width: none; gap: 8px; padding: 0 10px 10px; pointer-events: none !important; }
+  .dialhud > * { pointer-events: auto; }
+  .legend, body[data-view="solar"] .legend { display: flex; gap: 6px; max-height: none; overflow-x: auto; overflow-y: hidden; padding: 0; background: none; border: 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; margin: 0 -10px; padding: 0 10px; }
+  .legend::-webkit-scrollbar, #nav::-webkit-scrollbar { display: none; }
+  .legend h4 { display: none; }
+  .legend .li { width: auto; flex: none; white-space: nowrap; padding: 8px 11px; background: rgba(10, 11, 19, .86); border: 1px solid var(--line-2); border-radius: 18px; font-size: 12px; }
+  .legend .li.on { border-color: var(--gold); }
+  .legend .li b { margin-left: 2px; }
+  .solarctl { gap: 6px; }
+  .yearslide { padding: 4px 12px; }
+  .yearslide input { height: 34px; }
+  .bodypanel { left: 10px; right: 10px; width: auto; top: 6px; bottom: auto; max-height: 34vh; min-height: 0; }
+  .bodypanel h3 { font-size: 1.5rem; }
+}
+@media (max-width: 420px) { .brand b { font-size: 1.05rem; } }
+/* touch screens of any size: no hover-only affordances, bigger hit areas */
+@media (hover: none) { .trow .bg { height: 100%; } #nav a { min-height: 40px; } }
+@media (max-width: 860px) {
+  #rail { background: #0a0b13; box-shadow: 30px 0 60px rgba(0, 0, 0, .6); }
+  #cue { left: auto; right: 14px; transform: none; }
+  .cta { padding-right: 60px; }
+}
